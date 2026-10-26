@@ -3,30 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ahmed Alashwal — Systems Engineer · ERP, Web & Mobile</title>
+  <title>Ahmed Alashwal, Systems Engineer for ERP, Web and Mobile</title>
   <meta name="description" content="Ahmed Alashwal designs and builds ERP, web and mobile systems end to end: ERPNext/Frappe, Laravel, NestJS and Flutter. Based in Sana'a, Yemen.">
   <meta name="theme-color" content="#0B1628">
+  <link rel="canonical" href="https://ahmed-alashwal.vercel.app/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ahmed Alashwal — Systems Engineer · ERP, Web & Mobile">
+  <meta property="og:title" content="Ahmed Alashwal, Systems Engineer for ERP, Web and Mobile">
   <meta property="og:description" content="Systems that institutions run on. ERP, web and mobile, from the database to the interface.">
   <meta property="og:url" content="https://ahmed-alashwal.vercel.app/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_YE">
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@dawod/thmanyah-font-web@1.2.0/sans.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@dawod/thmanyah-font-web@1.2.0/serif-display.css">
-  <link rel="stylesheet" href="assets/css/tokens.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <style>
+    html { background: #0B1628; color: #E6EEFF; }
+    body { margin: 0; padding: 32px 20px; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif; }
+    main { max-width: 640px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.2; }
+    a { color: #A9C2FF; display: inline-block; padding: 10px 0; min-height: 44px; }
+    a:focus-visible { outline: 2px solid #8FB0FF; outline-offset: 3px; }
+    ul { margin: 16px 0 0; padding-inline-start: 20px; }
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ahmed Alashwal",
     "alternateName": "أحمد الأشول",
-    "jobTitle": "Systems Engineer — ERP, Web & Mobile",
+    "jobTitle": "Systems Engineer, ERP, Web and Mobile",
     "url": "https://ahmed-alashwal.vercel.app/",
     "email": "mailto:aalashwal.sa@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Sana'a", "addressCountry": "YE" },
@@ -34,69 +37,56 @@
     "knowsAbout": ["ERPNext", "Frappe", "Laravel", "Flutter", "NestJS", "PostgreSQL", "MySQL", "Docker"]
   }
   </script>
-  <script type="module" src="assets/js/main.js"></script>
+  <!--
+    Static-host router. On Vercel "/" is answered by api/page.mjs and this file is bypassed.
+    Theme precedence: ?theme= (known id), cookie aa_theme, localStorage aa_theme, then cinematic. Unknown ids are ignored.
+  -->
+  <script>
+  (function () {
+    'use strict';
+    var IDS = ['ledger', 'guilloche', 'bench', 'cinematic', 'blueprint', 'broadside', 'desktop', 'neon', 'aurora'];
+    var FALLBACK = 'cinematic';
+    function valid(id) { return typeof id === 'string' && IDS.indexOf(id) !== -1; }
+    function fromQuery(search) {
+      var m = /[?&]theme=([^&#]*)/.exec(String(search || ''));
+      if (!m) return null;
+      try { return decodeURIComponent(m[1]); } catch (e) { return null; }
+    }
+    function fromCookie(cookie) {
+      var m = /(?:^|;\s*)aa_theme=([^;]*)/.exec(String(cookie || ''));
+      if (!m) return null;
+      try { return decodeURIComponent(m[1]); } catch (e) { return null; }
+    }
+    function pick(search, cookie, stored) {
+      var order = [fromQuery(search), fromCookie(cookie), stored];
+      for (var i = 0; i < order.length; i++) if (valid(order[i])) return order[i];
+      return FALLBACK;
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('aa_theme'); } catch (e) { /* storage blocked */ }
+    var id = pick(location.search, document.cookie, stored);
+    location.replace('/themes/' + id + '/' + location.search + location.hash);
+  })();
+  </script>
 </head>
 <body>
-  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-
-  <header class="topbar">
-    <div class="wrap topbar__inner">
-      <a class="brand" href="#top" aria-label="Ahmed Alashwal">
-        <svg class="mark" viewBox="0 0 48 48" width="28" height="28" aria-hidden="true" focusable="false"><path class="mark__legs" d="M8 43 24 5l16 38"/><rect class="mark__block" x="19" y="26" width="10" height="10"/></svg>
-        <span class="brand__text lat"><b>Ahmed Alashwal</b><small>Systems Engineer</small></span>
-      </a>
-      <nav class="nav" id="nav" aria-label="Sections"></nav>
-      <div class="topbar__tools">
-        <button class="tool-btn" id="lang-btn" type="button" lang="ar">العربية</button>
-        <button class="tool-btn" id="cmd-btn" type="button" aria-haspopup="dialog" aria-controls="palette"><span data-i18n="cmd.open">Commands</span> <kbd class="lat" data-shortcut>Ctrl K</kbd></button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero__head">
-        <p class="eyebrow lat" data-i18n="hero.eyebrow">// system.canvas · Sana'a</p>
-        <h1 class="hero__title" id="hero-title" data-i18n="hero.title">Systems that institutions run on.</h1>
-        <p class="hero__lede" data-i18n="hero.lede">I design and build ERP, web and mobile systems end to end, from the database to the interface, for organisations that need software they can depend on.</p>
-        <div class="hero__ctas">
-          <a class="btn btn--primary" href="#estimator" data-i18n="hero.ctaEstimate">Estimate a project</a>
-          <a class="btn btn--ghost" href="#projects" data-i18n="hero.ctaProjects">Browse projects</a>
-        </div>
-      </div>
-      <div class="canvas-frame">
-        <div class="frame-label"><span class="lat">architecture.canvas</span><span data-i18n="hero.hint">Select a domain to inspect it</span></div>
-        <div class="graph" id="graph"></div>
-      </div>
-    </section>
-    <section class="section wrap" id="about" aria-labelledby="about-h"></section>
-    <section class="section wrap" id="skills" aria-labelledby="skills-h"></section>
-    <section class="section wrap" id="projects" aria-labelledby="projects-h"></section>
-    <section class="section wrap" id="log" aria-labelledby="log-h"></section>
-    <section class="section wrap" id="services" aria-labelledby="services-h"></section>
-    <section class="section wrap" id="contact" aria-labelledby="contact-h"></section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer__inner"><span class="lat">© 2026 Ahmed Alashwal</span><span data-i18n="footer.made">Hand-built with HTML, CSS and JavaScript. No frameworks.</span></div>
-  </footer>
-
-  <aside class="inspector" id="inspector" role="dialog" aria-modal="false" aria-labelledby="inspector-title" hidden></aside>
-  <dialog class="dialog" id="project-dialog" aria-labelledby="project-title"></dialog>
-  <dialog class="palette" id="palette" aria-label="Command palette"></dialog>
-
-  <div class="statusbar">
-    <div class="wrap statusbar__inner">
-      <span class="statusbar__item"><i class="status-dot" aria-hidden="true"></i><span data-i18n="status.available">Available for projects</span></span>
-      <span class="statusbar__item hide-sm" data-i18n="status.location">Sana'a · UTC+3</span>
-      <span class="statusbar__msg" id="status-msg" role="status" aria-live="polite"></span>
-      <span class="statusbar__end">
-        <button type="button" id="status-lang" data-i18n="lang.switch">العربية</button>
-        <button type="button" id="status-cmd"><kbd class="lat" data-shortcut>Ctrl K</kbd> <span data-i18n="cmd.open">Commands</span></button>
-      </span>
-    </div>
-  </div>
-
-  <noscript><p class="wrap noscript">This page needs JavaScript for its interactive canvas. Email: aalashwal.sa@gmail.com · GitHub: github.com/AhmedAl-Ashwal</p></noscript>
+  <noscript>
+    <main>
+      <h1>Ahmed Alashwal</h1>
+      <p>Systems engineer for ERP, web and mobile. Choose a design of this site:</p>
+      <ul>
+        <li><a href="/themes/cinematic/">Cobalt Cinema</a></li>
+        <li><a href="/themes/ledger/">Live Ledger</a></li>
+        <li><a href="/themes/guilloche/">Security Print</a></li>
+        <li><a href="/themes/bench/">Signal Bench</a></li>
+        <li><a href="/themes/blueprint/">Cyanotype Plate</a></li>
+        <li><a href="/themes/broadside/">Broadside Poster</a></li>
+        <li><a href="/themes/desktop/">Desktop OS</a></li>
+        <li><a href="/themes/neon/">Neon Sign</a></li>
+        <li><a href="/themes/aurora/">Quiet Aurora</a></li>
+      </ul>
+      <p>Email: <a href="mailto:aalashwal.sa@gmail.com">aalashwal.sa@gmail.com</a> | <a href="/privacy.html">Privacy</a></p>
+    </main>
+  </noscript>
 </body>
 </html>

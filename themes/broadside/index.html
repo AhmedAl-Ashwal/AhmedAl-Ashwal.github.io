@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Alashwal | Broadside Poster</title>
+<meta name="description" content="Ahmed Alashwal, systems engineer in Sana'a. ERP, web and mobile systems for institutions.">
+<meta name="theme-color" content="#ECEEF2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=Cairo:wght@400;600;700;900&family=Lalezar&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/themes/broadside/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Ink-edge roughness for the big type: light displacement so text stays crisp -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="rough" x="-2%" y="-6%" width="104%" height="112%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.09 0.12" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough-s" x="-2%" y="-6%" width="104%" height="112%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.12 0.14" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<a class="skip" href="#main" id="skip">Skip to content</a>
+
+<header class="top" id="header">
+  <a class="brand" href="#top" aria-label="Ahmed Alashwal">
+    <span class="mark"><svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg></span>
+    <span class="brand-txt">
+      <span class="brand-name" id="brandName">Ahmed Alashwal</span>
+      <span class="brand-role"><span lang="en" dir="ltr">Systems Engineer</span> / <span lang="ar" dir="rtl">مهندس أنظمة</span></span>
+    </span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Primary"></nav>
+  <button class="lang-btn" type="button" id="langBtn">العربية</button>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO -->
+  <section id="top" class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="fit-group hero-fit" id="heroFit" data-hero="1">
+        <h1 id="heroTitle" class="fit-h"></h1>
+      </div>
+      <div class="hero-strip rv">
+        <p class="lede" id="heroLede"></p>
+        <div class="cta">
+          <a class="btn btn-ink" id="ctaEstimate" href="#services"></a>
+          <a class="btn btn-line" id="ctaProjects" href="#projects"></a>
+          <button class="btn-text" type="button" id="repress"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about" class="sec" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="fit-group sec-fit" data-sec="about"><h2 id="about-h" class="fit-h"></h2></div>
+      <div class="about-grid">
+        <div class="about-copy rv">
+          <p class="body-big" id="aboutP1"></p>
+          <p class="body" id="aboutP2"></p>
+        </div>
+        <div class="facts" id="facts"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS -->
+  <section id="skills" class="sec" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="fit-group sec-fit" data-sec="skills"><h2 id="skills-h" class="fit-h"></h2></div>
+      <div class="wall" id="wall"></div>
+      <div class="wall-detail" id="wallDetail"></div>
+    </div>
+  </section>
+
+  <!-- 4. PROJECTS -->
+  <section id="projects" class="sec" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="fit-group sec-fit" data-sec="projects"><h2 id="projects-h" class="fit-h"></h2></div>
+      <ol class="rank" id="rank"></ol>
+    </div>
+  </section>
+
+  <!-- 5. LOG -->
+  <section id="log" class="sec" aria-labelledby="log-h">
+    <div class="wrap">
+      <div class="fit-group sec-fit" data-sec="log"><h2 id="log-h" class="fit-h"></h2></div>
+      <ol class="sched" id="sched"></ol>
+      <div class="lc" id="lc"></div>
+    </div>
+  </section>
+
+  <!-- 6. SERVICES -->
+  <section id="services" class="sec" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="fit-group sec-fit" data-sec="services"><h2 id="services-h" class="fit-h"></h2></div>
+      <ul class="prices" id="prices"></ul>
+      <div class="p-foot" id="pFoot"></div>
+      <div class="est rv dark" id="est"></div>
+      <p class="sr-only" id="estLive" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT -->
+  <section id="contact" class="sec sec-last" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="fit-group sec-fit" data-sec="contact"><h2 id="contact-h" class="fit-h"></h2></div>
+      <div class="contact-head rv">
+        <p class="body-big" id="contactLede"></p>
+        <p class="avail" id="avail"></p>
+      </div>
+      <div class="bands" id="bands"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span id="footName"></span>
+    <a href="#top" id="footTop"></a>
+  </div>
+</footer>
+
+<script src="/shared/themes.js"></script>
+<script src="/shared/content.js"></script>
+<script src="/shared/stress-content.js"></script>
+<script src="/shared/estimator.js"></script>
+<script src="/themes/broadside/ui.js"></script>
+<script src="/shared/shell.js" data-id="broadside"></script>
+<script src="/themes/broadside/app.js"></script>
+</body>
+</html>

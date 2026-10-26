@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Alashwal | Quiet Aurora</title>
+<meta name="theme-color" content="#F6F7FB">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Sora:wght@200;300;400;500&family=Tajawal:wght@200;300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/themes/aurora/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main" data-ui="skip"></a>
+<div class="light" id="light" aria-hidden="true"></div>
+<div class="sentinel" id="sentinel" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand rise" href="#top">
+      <span class="brand__tile"><svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg></span>
+      <span class="brand__txt">
+        <span class="brand__name" data-site="profile.name"></span>
+        <span class="brand__role" data-ui="role"></span>
+      </span>
+    </a>
+    <nav class="nav rise" id="nav" style="--d:.12s" data-ui-label="navLabel">
+      <span class="pill" aria-hidden="true"></span>
+    </nav>
+    <div class="hdr__tools rise" style="--d:.2s">
+      <button class="lang" type="button" id="langBtn"></button>
+      <button class="menu" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav">
+        <span class="menu__ico" aria-hidden="true"></span><span data-ui="menu"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="top" class="hero" aria-labelledby="heroTitle">
+  <div class="sky" id="sky" aria-hidden="true">
+    <div class="cloud cloud--a"><div class="cloud__core"></div><div class="cloud__ring"></div></div>
+    <div class="cloud cloud--b"><div class="cloud__core"></div><div class="cloud__ring"></div></div>
+    <div class="cloud cloud--c"><div class="cloud__core"></div><div class="cloud__ring"></div></div>
+  </div>
+  <div class="wrap hero__in">
+    <p class="status rise" style="--d:.15s"><i class="orb"></i><span data-site="status.available"></span></p>
+    <h1 class="hero__title" id="heroTitle"></h1>
+    <p class="hero__lede rise" style="--d:1s" data-site="hero.lede"></p>
+    <div class="hero__cta rise" style="--d:1.15s">
+      <a class="btn btn--solid" id="ctaEst" href="#services" data-magnet><span class="btn__in" data-site="hero.ctaEstimate"></span></a>
+      <a class="btn btn--line" id="ctaProj" href="#projects" data-magnet><span class="btn__in" data-site="hero.ctaProjects"></span></a>
+    </div>
+  </div>
+  <div class="hero__hair" aria-hidden="true"></div>
+</section>
+
+<section id="about" class="sec about" aria-labelledby="aboutEy">
+  <div class="wrap about__grid">
+    <div class="about__text">
+      <p class="eyebrow reveal" id="aboutEy" data-site="nav.about"></p>
+      <p class="about__lead reveal" data-site="about.p1"></p>
+      <p class="about__body reveal" data-site="about.p2"></p>
+    </div>
+    <dl class="facts">
+      <div class="fact reveal draw">
+        <dt data-ui="yearsLabel"></dt>
+        <dd data-count="years"></dd>
+      </div>
+      <div class="fact reveal draw">
+        <dt data-ui="appsLabel"></dt>
+        <dd data-count="erpApps"></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section id="skills" class="sec skills" aria-labelledby="skillsTitle">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-site="nav.skills"></p>
+      <h2 class="sec__title" id="skillsTitle" data-ui="skillsTitle"></h2>
+    </header>
+    <div class="skills__grid">
+      <div class="tabs reveal" id="tabs" role="tablist" aria-orientation="vertical" data-ui-label="skillsTabs"><span class="pill" aria-hidden="true"></span></div>
+      <div class="panel reveal" id="skillPanel" role="tabpanel" tabindex="0">
+        <p class="panel__idx" id="panelIdx"></p>
+        <h3 class="panel__label" id="panelLabel"></h3>
+        <p class="panel__sum" id="panelSum"></p>
+        <ul class="chips chips--panel" id="panelChips"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="sec projects" aria-labelledby="projTitle">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-site="nav.projects"></p>
+      <h2 class="sec__title" id="projTitle" data-site="titles.projects"></h2>
+    </header>
+    <ol class="rows" id="rows"></ol>
+  </div>
+</section>
+
+<section id="log" class="sec log" aria-labelledby="logTitle">
+  <div class="wrap log__grid">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-site="nav.log"></p>
+      <h2 class="sec__title" id="logTitle" data-site="titles.log"></h2>
+    </header>
+    <div class="log__main">
+      <ol class="tl" id="tl"></ol>
+      <div class="extras" id="logExtra"></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="sec services" aria-labelledby="svcTitle">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-site="nav.services"></p>
+      <h2 class="sec__title" id="svcTitle" data-site="titles.services"></h2>
+    </header>
+    <div class="svc" id="svc">
+      <article class="svc__feature reveal" id="svcFeature"></article>
+      <ul class="svc__list" id="svcList"></ul>
+    </div>
+    <div class="svc__foot" id="svcFoot">
+      <p class="svc__note" id="svcNote"></p>
+      <a class="svc__guide" id="svcGuide" target="_blank" rel="noopener"></a>
+    </div>
+
+    <div class="est gb reveal" id="est" role="group" aria-labelledby="estTitle" hidden>
+      <div class="est__ctl">
+        <h3 class="est__title" id="estTitle"></h3>
+        <p class="est__hint" id="estHint"></p>
+        <div class="est__items" id="estItems"></div>
+      </div>
+      <div class="est__out" id="estOut">
+        <p class="est__lab" id="estLab"></p>
+        <p class="est__range" id="estRange" aria-hidden="true"></p>
+        <p class="sr" id="estSr" aria-live="polite"></p>
+        <p class="est__empty" id="estEmpty"></p>
+        <ul class="est__lines" id="estLines"></ul>
+        <div class="est__acts" id="estActs">
+          <button class="btn btn--solid" type="button" id="estSend" data-magnet><span class="btn__in" id="estSendTxt"></span></button>
+          <a class="btn btn--line btn--sm" id="estWa" target="_blank" rel="noopener"></a>
+          <a class="btn btn--line btn--sm" id="estMail"></a>
+          <button class="btn btn--ghost" type="button" id="estReset"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="sec contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-site="nav.contact"></p>
+      <h2 class="sec__title" id="contactTitle" data-site="contact.title"></h2>
+      <p class="contact__lede" data-site="contact.lede"></p>
+    </header>
+    <a class="mega reveal" id="mega" target="_blank" rel="noopener" data-magnet>
+      <span class="mega__label" data-ui="whatsapp"></span>
+      <span class="mega__text" id="megaText" dir="ltr"></span>
+      <span class="mega__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <span class="mega__line" aria-hidden="true"></span>
+    </a>
+    <ul class="chan" id="chan"></ul>
+    <div class="contact__msg reveal"><button class="btn btn--line" type="button" id="msgBtn" data-magnet><span class="btn__in" id="msgBtnTxt"></span></button></div>
+    <p class="avail reveal"><i class="orb"></i><span data-site="status.available"></span></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p class="foot__name"><span data-site="profile.name"></span> <span class="foot__sep" aria-hidden="true">/</span> <span data-ui="location"></span></p>
+    <a class="foot__top" href="#top" data-ui="top"></a>
+  </div>
+</footer>
+
+<div class="peek" id="peek" aria-hidden="true"><div class="peek__card gb" id="peekCard"></div></div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetName">
+  <div class="sheet__in">
+    <button class="sheet__x" type="button" id="sheetX" data-ui-label="close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <p class="sheet__code" id="sheetCode"></p>
+    <h3 class="sheet__name" id="sheetName"></h3>
+    <p class="sheet__sector" id="sheetSector"></p>
+    <div class="sheet__rule" aria-hidden="true"></div>
+    <dl class="sheet__role"><dt data-ui="roleLabel"></dt><dd id="sheetRole"></dd></dl>
+    <p class="sheet__sum" id="sheetSum"></p>
+    <div class="sheet__hl" id="sheetHl"></div>
+    <div class="sheet__detail" id="sheetDetail"></div>
+    <p class="sheet__lab" data-ui="stackLabel"></p>
+    <ul class="chips" id="sheetStack"></ul>
+    <a class="btn btn--solid" id="sheetWa" target="_blank" rel="noopener" data-magnet><span class="btn__in" data-ui="discuss"></span></a>
+  </div>
+</dialog>
+
+<script src="/shared/themes.js"></script>
+<script src="/shared/content.js"></script>
+<script src="/shared/stress-content.js"></script>
+<script src="/shared/estimator.js"></script>
+<script src="/themes/aurora/ui.js"></script>
+<script src="/shared/shell.js" data-id="aurora"></script>
+<script src="/themes/aurora/app.js"></script>
+</body>
+</html>

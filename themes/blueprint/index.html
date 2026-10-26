@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Alashwal | Cyanotype Plate</title>
+<meta name="theme-color" content="#0F3A9A">
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Azeret+Mono:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/themes/blueprint/style.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<a class="skip" href="#main" data-ui="a11y.skip">Skip to content</a>
+
+<!-- shared drawing defs: arrowhead marker + section hatch -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5 10 5 0 8.5z"/></marker>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7"/></pattern>
+  </defs>
+</svg>
+
+<div class="sheet" aria-hidden="true"><i class="ct ct-t"></i><i class="ct ct-b"></i><i class="ct ct-s"></i><i class="ct ct-e"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="sentinel" aria-hidden="true"></div>
+
+<header class="bar" id="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top" aria-label="Ahmed Alashwal">
+      <span class="tile"><svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg></span>
+      <span class="brand-t"><b data-site="profile.name"></b><small data-ui="brand.role">Systems Engineer</small></span>
+    </a>
+    <nav class="nav" id="nav" data-uiaria="nav.aria"></nav>
+    <div class="bar-act">
+      <button type="button" class="lang" id="langBtn"></button>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><span class="mb-ico" aria-hidden="true"></span><span data-ui="nav.menu">Index</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section id="top" class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow ld-in" id="heroStatus" style="--i:0"><span class="pt" aria-hidden="true"></span><span data-site="status.available"></span></p>
+      <h1 id="h1" data-site="hero.title" data-split></h1>
+      <p class="lede ld-in" style="--i:6" data-site="hero.lede"></p>
+      <div class="cta ld-in" style="--i:7">
+        <a class="btn btn-primary" id="ctaEst" href="#services"><span data-site="hero.ctaEstimate"></span><svg class="ar" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        <a class="btn" id="ctaProj" href="#projects"><span data-site="hero.ctaProjects"></span></a>
+      </div>
+    </div>
+
+    <div class="plate ld-in" style="--i:2" id="plateWrap">
+      <svg id="plate" viewBox="0 0 760 590" role="group" aria-labelledby="plateT">
+        <title id="plateT" data-ui="plate.title">Warren truss under a movable load</title>
+        <g class="ann">
+          <path class="cl" d="M380 6V470"/>
+          <!-- supports -->
+          <g class="sup">
+            <path d="M70 382 54 410H86Z"/><path d="M36 410H104"/><rect x="36" y="410" width="68" height="10" fill="url(#hatch)" stroke="none"/>
+            <path d="M690 382 674 404H706Z"/><circle cx="681" cy="409" r="4.6"/><circle cx="699" cy="409" r="4.6"/><path d="M656 414H724"/><rect x="656" y="414" width="68" height="10" fill="url(#hatch)" stroke="none"/>
+          </g>
+          <g id="dims" class="dims"></g>
+          <path id="rA" class="arrow" d="" marker-end="url(#ah)"/><text id="rAt" class="sym" x="70" y="494" text-anchor="middle">RA</text>
+          <path id="rB" class="arrow" d="" marker-end="url(#ah)"/><text id="rBt" class="sym" x="690" y="494" text-anchor="middle">RB</text>
+        </g>
+        <g id="mem"></g>
+        <g id="nod"></g>
+        <g id="loadG">
+          <path id="hanger" class="hang" d=""/>
+          <path id="larrow" class="arrow" d="" marker-end="url(#ah)"/><text id="lt" class="sym" x="0" y="0">P</text>
+          <g id="block" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">
+            <circle class="pulse" r="30" cx="0" cy="0"/>
+            <rect class="fr" x="-27" y="-27" width="54" height="54" rx="5"/>
+            <rect class="blk" x="-20" y="-20" width="40" height="40" rx="3"/>
+            <rect class="key" x="-9" y="-9" width="18" height="18"/>
+            <path class="tick" d="M-20 0H-14M14 0H20M0 -20V-14M0 14V20"/>
+            <rect class="hit" x="-52" y="-52" width="104" height="104"/>
+          </g>
+        </g>
+      </svg>
+
+      <div class="card card-forces">
+        <p class="cap" data-ui="plate.forces">Member forces</p>
+        <dl class="ro">
+          <div><dt><svg class="sw" width="26" height="8" aria-hidden="true"><path d="M1 4H25"/></svg><span data-ui="plate.tension">Tension</span></dt><dd id="roT">-</dd></div>
+          <div><dt><svg class="sw" width="26" height="8" aria-hidden="true"><path class="dash" d="M1 4H25"/></svg><span data-ui="plate.compression">Compression</span></dt><dd id="roC">-</dd></div>
+          <div class="ro-m"><dt id="roMn">-</dt><dd id="roM">-</dd></div>
+        </dl>
+      </div>
+      <div class="card card-loads">
+        <p class="cap" data-ui="plate.loads">Load and reactions</p>
+        <dl class="ro">
+          <div><dt><b>P</b> <span data-ui="plate.load">Load</span></dt><dd id="roP">-</dd></div>
+          <div><dt><b>x</b> <span data-ui="plate.pos">Position</span></dt><dd id="roX">-</dd></div>
+          <div><dt><b>RA</b> <span data-ui="plate.reaction">Reaction</span></dt><dd id="roA">-</dd></div>
+          <div><dt><b>RB</b> <span data-ui="plate.reaction">Reaction</span></dt><dd id="roB">-</dd></div>
+          <div><dt><b>&delta;</b> <span data-ui="plate.sag">Deflection</span></dt><dd id="roD">-</dd></div>
+        </dl>
+      </div>
+      <p class="hint"><span data-ui="plate.hint">Drag the block, or use the arrow keys. Down adds load.</span> <span id="exag"></span></p>
+    </div>
+  </div>
+
+  <div class="wrap hero-foot ld-in" style="--i:9">
+    <div class="tb" role="group" data-uiaria="tb.label">
+      <div class="tb-r"><span class="k" data-ui="tb.name">Name</span><span class="v" data-site="profile.name"></span></div>
+      <div class="tb-r"><span class="k" data-ui="tb.disc">Discipline</span><span class="v" data-site="profile.title"></span></div>
+      <div class="tb-r"><span class="k" data-ui="tb.date">Date</span><span class="v mono" data-date></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="sec" aria-labelledby="about-h">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <h2 id="about-h" data-site="nav.about"></h2>
+      <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dt" data-ui="about.dim">general notes</span><span class="dl"></span></div>
+    </header>
+    <div class="about-grid">
+      <div class="notes rv">
+        <p class="note-h mono" data-ui="about.notes">General notes</p>
+        <p data-site="about.p1"></p>
+        <p data-site="about.p2"></p>
+      </div>
+      <div class="facts">
+        <figure class="fact rv" style="--d:1">
+          <div class="fnum mono" data-site="profile.years"></div>
+          <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dl"></span></div>
+          <figcaption data-ui="about.years">years of experience</figcaption>
+        </figure>
+        <figure class="fact rv" style="--d:2">
+          <div class="fnum mono" data-site="profile.erpApps"></div>
+          <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dl"></span></div>
+          <figcaption data-ui="about.apps">custom ERP apps</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="sec" aria-labelledby="skills-h">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <h2 id="skills-h" data-site="nav.skills"></h2>
+      <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dt" id="dSkills"></span><span class="dl"></span></div>
+    </header>
+    <div class="legend rv">
+      <div class="lg-cap mono" aria-hidden="true"><span data-ui="skills.symbol">Symbol</span><span data-ui="skills.domain">Domain</span></div>
+      <ul class="lg-list" id="skillList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="sec" aria-labelledby="projects-h">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <h2 id="projects-h" data-site="titles.projects"></h2>
+      <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dt" id="dProjects"></span><span class="dl"></span></div>
+    </header>
+    <div class="detail-grid" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- ============ LOG ============ -->
+<section id="log" class="sec" aria-labelledby="log-h">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <h2 id="log-h" data-site="titles.log"></h2>
+      <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dt" id="dLog"></span><span class="dl"></span></div>
+    </header>
+    <div class="revs rv" role="table" data-uiaria="log.label">
+      <div class="revs-h" role="row">
+        <span role="columnheader" data-ui="log.rev">Rev</span>
+        <span role="columnheader" data-ui="log.period">Period</span>
+        <span role="columnheader" data-ui="log.desc">Description</span>
+        <span role="columnheader" data-ui="log.org">Organisation</span>
+      </div>
+      <div role="rowgroup" id="revRows"></div>
+    </div>
+    <div class="revs-more" id="revMore"></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="sec" aria-labelledby="services-h">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <h2 id="services-h" data-site="titles.services"></h2>
+      <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dt" id="dServices"></span><span class="dl"></span></div>
+    </header>
+    <div class="price-blk" id="priceBlk">
+      <header class="sub-h rv">
+        <h3 id="priceH"></h3>
+        <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dl"></span></div>
+      </header>
+      <div class="price rv" role="table" data-uiaria="price.label">
+        <div class="price-h" role="row">
+          <span role="columnheader" data-ui="price.item">Item</span>
+          <span role="columnheader" data-ui="price.desc">Description</span>
+          <span role="columnheader" data-ui="price.rate">Rate</span>
+        </div>
+        <div role="rowgroup" id="priceRows"></div>
+      </div>
+      <p class="note rv" id="priceNote"></p>
+    </div>
+
+    <div class="est-blk" id="estBlk">
+      <header class="sub-h rv">
+        <h3 id="estH"></h3>
+        <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dl"></span></div>
+      </header>
+      <div class="bom rv" id="bom" role="group" data-uiaria="est.label">
+        <div class="bom-h" aria-hidden="true">
+          <span data-ui="est.item">Item</span>
+          <span data-ui="est.desc">Description</span>
+          <span data-ui="est.rate">Rate</span>
+          <span data-ui="est.qty">Qty</span>
+          <span data-ui="est.amount">Amount</span>
+        </div>
+        <div id="bomRows"></div>
+        <div class="bom-sum" id="bomSum"></div>
+        <div class="bom-t">
+          <span class="bt-l"><b data-ui="est.total">Total</b><small data-ui="est.totalSub">Estimated range</small></span>
+          <span class="bt-v mono" id="total"></span>
+        </div>
+      </div>
+      <p class="sr" id="totalSR" role="status" aria-live="polite"></p>
+      <p class="note rv" id="estNote"></p>
+      <div class="bom-act rv" id="bomAct">
+        <button type="button" class="btn btn-primary" id="estSend"><span data-ui="est.send">Send this estimate</span><svg class="ar" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <a class="btn" id="estWa" target="_blank" rel="noopener"><span data-ui="est.wa">Send on WhatsApp</span></a>
+        <a class="btn" id="estMail"><span data-ui="est.mail">Send by email</span></a>
+        <button type="button" class="btn btn-quiet" id="estReset"><span data-ui="est.reset">Reset</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="sec sec-last" aria-labelledby="contact-h">
+  <div class="wrap">
+    <header class="sec-h rv">
+      <h2 id="contact-h" data-site="nav.contact"></h2>
+      <div class="dim" aria-hidden="true"><span class="dl"></span><span class="dt" data-ui="contact.dim">schedule</span><span class="dl"></span></div>
+    </header>
+    <div class="contact-grid">
+      <div class="contact-copy rv">
+        <p class="big" data-site="contact.title"></p>
+        <p class="lede" data-site="contact.lede"></p>
+        <p class="eyebrow" id="contactStatus"><span class="pt" aria-hidden="true"></span><span data-site="status.available"></span></p>
+        <div class="cta">
+          <a class="btn btn-primary" id="waBtn" target="_blank" rel="noopener"><span data-ui="contact.wa">Message on WhatsApp</span><svg class="ar" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <button type="button" class="btn" id="msgBtn"><span id="msgLbl">Send a message</span></button>
+        </div>
+      </div>
+      <ul class="sched rv" id="contactList" style="--d:1"></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="tb tb-big" role="group" data-uiaria="tb.label">
+      <div class="tb-r"><span class="k" data-ui="tb.name">Name</span><span class="v" data-site="profile.name"></span></div>
+      <div class="tb-r"><span class="k" data-ui="tb.disc">Discipline</span><span class="v" data-site="profile.title"></span></div>
+      <div class="tb-r"><span class="k" data-ui="tb.date">Date</span><span class="v mono" data-date></span></div>
+      <div class="tb-r"><span class="k">URL</span><span class="v mono" dir="ltr" id="footUrl"></span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Section view (project detail) -->
+<dialog class="sv" id="sv" aria-labelledby="svName">
+  <div class="sv-in">
+    <div class="sv-top">
+      <svg class="cut" width="120" height="26" viewBox="0 0 120 26" aria-hidden="true"><path class="c1" d="M4 13H116"/><path class="c2" d="M12 4V22M108 4V22"/><path class="c3" d="M12 4 4 4M108 4l8 0"/></svg>
+      <span class="mono sv-lab" data-ui="proj.section">Section view</span>
+      <span class="mono sv-code" id="svCode"></span>
+      <button type="button" class="sv-x" id="svClose"><span data-ui="proj.close">Close</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
+    </div>
+    <div class="sv-grid">
+      <div class="sv-main">
+        <h3 class="sv-name" id="svName"></h3>
+        <p class="mono sv-meta"><span id="svSector"></span><span id="svYears"></span></p>
+        <p class="k mono" data-ui="proj.role">Role</p>
+        <p class="sv-role" id="svRole"></p>
+        <p class="k mono" data-ui="proj.summary">Summary</p>
+        <p class="sv-sum" id="svSum"></p>
+        <div class="sv-detail" id="svDetail"></div>
+      </div>
+      <div class="sv-side">
+        <div class="hatchbox" aria-hidden="true"></div>
+        <p class="k mono" data-ui="proj.highlights">Highlights</p>
+        <ul class="hl" id="svHl"></ul>
+        <p class="k mono" data-ui="proj.stack">Stack</p>
+        <ul class="stk" id="svStack"></ul>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="/shared/themes.js"></script>
+<script src="/shared/content.js"></script>
+<script src="/shared/stress-content.js"></script>
+<script src="/shared/estimator.js"></script>
+<script src="/themes/blueprint/ui.js"></script>
+<script src="/shared/shell.js" data-id="blueprint"></script>
+<script src="/themes/blueprint/app.js"></script>
+</body>
+</html>

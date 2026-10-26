@@ -1,0 +1,2828 @@
+{
+ "ledger": {
+  "ui": {
+   "skip": {
+    "en": "Skip to content",
+    "ar": "تخطَّ إلى المحتوى"
+   },
+   "role": {
+    "en": "Systems Engineer",
+    "ar": "مهندس أنظمة"
+   },
+   "menu": {
+    "en": "Menu",
+    "ar": "القائمة"
+   },
+   "navLabel": {
+    "en": "Sections",
+    "ar": "الأقسام"
+   },
+   "close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "langBtn": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "journalTitle": {
+    "en": "General journal",
+    "ar": "دفتر اليومية العام"
+   },
+   "postHint": {
+    "en": "Click an entry to post it.",
+    "ar": "انقر على قيد لترحيله."
+   },
+   "colDate": {
+    "en": "Date",
+    "ar": "التاريخ"
+   },
+   "colEntry": {
+    "en": "Entry",
+    "ar": "القيد"
+   },
+   "colDebit": {
+    "en": "Debit",
+    "ar": "مدين"
+   },
+   "colCredit": {
+    "en": "Credit",
+    "ar": "دائن"
+   },
+   "dr": {
+    "en": "Dr",
+    "ar": "مدين"
+   },
+   "cr": {
+    "en": "Cr",
+    "ar": "دائن"
+   },
+   "balanceLabel": {
+    "en": "Balance carried forward",
+    "ar": "الرصيد المرحَّل"
+   },
+   "balanceUnit": {
+    "en": "entries posted",
+    "ar": "قيداً مرحَّلاً"
+   },
+   "moreEntries": {
+    "en": "{n} more entries in the projects ledger",
+    "ar": "{n} قيود أخرى في دفتر المشاريع"
+   },
+   "posted": {
+    "en": "Posted",
+    "ar": "مُرحَّل"
+   },
+   "postedOf": {
+    "en": "{n} of {m} posted",
+    "ar": "رُحِّل {n} من {m}"
+   },
+   "folio": {
+    "en": "Folio",
+    "ar": "الصفحة"
+   },
+   "orig": {
+    "en": "Original",
+    "ar": "الأصل"
+   },
+   "dup": {
+    "en": "Duplicate",
+    "ar": "صورة ثانية"
+   },
+   "trip": {
+    "en": "Triplicate",
+    "ar": "صورة ثالثة"
+   },
+   "empty": {
+    "en": "Nothing is posted here yet.",
+    "ar": "لا توجد قيود هنا بعد."
+   },
+   "aboutTotals": {
+    "en": "Grand totals",
+    "ar": "المجاميع الكلية"
+   },
+   "factYears": {
+    "en": "years of experience",
+    "ar": "سنوات خبرة"
+   },
+   "factApps": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "coa": {
+    "en": "Chart of accounts",
+    "ar": "دليل الحسابات"
+   },
+   "coaHint": {
+    "en": "Open an account to read its note.",
+    "ar": "افتح حساباً لقراءة ملاحظته."
+   },
+   "coaSkills": {
+    "en": "Skills in this account",
+    "ar": "المهارات في هذا الحساب"
+   },
+   "account": {
+    "en": "Account",
+    "ar": "حساب"
+   },
+   "entriesHint": {
+    "en": "Each entry opens as a voucher.",
+    "ar": "كل قيد يُفتح كمستند."
+   },
+   "openVoucher": {
+    "en": "Open voucher",
+    "ar": "افتح المستند"
+   },
+   "voucher": {
+    "en": "Journal voucher",
+    "ar": "قيد يومية"
+   },
+   "roleLabel": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "narration": {
+    "en": "Narration",
+    "ar": "البيان"
+   },
+   "stackLabel": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "prev": {
+    "en": "Previous entry",
+    "ar": "القيد السابق"
+   },
+   "next": {
+    "en": "Next entry",
+    "ar": "القيد التالي"
+   },
+   "to": {
+    "en": "to",
+    "ar": "إلى"
+   },
+   "present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "openItem": {
+    "en": "Open",
+    "ar": "مفتوح"
+   },
+   "closedItem": {
+    "en": "Closed",
+    "ar": "مغلق"
+   },
+   "courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "invoice": {
+    "en": "Invoice",
+    "ar": "فاتورة"
+   },
+   "issued": {
+    "en": "Issued",
+    "ar": "التاريخ"
+   },
+   "billedTo": {
+    "en": "Billed to",
+    "ar": "الفاتورة إلى"
+   },
+   "yourOrg": {
+    "en": "Your organisation",
+    "ar": "مؤسستك"
+   },
+   "colCode": {
+    "en": "Code",
+    "ar": "الرمز"
+   },
+   "colItem": {
+    "en": "Item",
+    "ar": "البند"
+   },
+   "colAmount": {
+    "en": "Amount",
+    "ar": "المبلغ"
+   },
+   "guide": {
+    "en": "Download the price guide (PDF)",
+    "ar": "تنزيل دليل الأسعار (PDF)"
+   },
+   "builder": {
+    "en": "Invoice builder",
+    "ar": "منشئ الفاتورة"
+   },
+   "builderHint": {
+    "en": "Choose the items. The lines print, the total rolls.",
+    "ar": "اختر البنود. تُطبع السطور ويتدحرج الإجمالي."
+   },
+   "optNone": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "chooseOne": {
+    "en": "Choose one",
+    "ar": "اختر واحداً"
+   },
+   "needs": {
+    "en": "Requires: {names}",
+    "ar": "يتطلب: {names}"
+   },
+   "needsGeneric": {
+    "en": "Not available with the current selection.",
+    "ar": "غير متاح مع الاختيار الحالي."
+   },
+   "subtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "discount": {
+    "en": "Discount",
+    "ar": "خصم"
+   },
+   "vat": {
+    "en": "VAT",
+    "ar": "ضريبة القيمة المضافة"
+   },
+   "total": {
+    "en": "Total",
+    "ar": "الإجمالي"
+   },
+   "estOnly": {
+    "en": "Estimate only.",
+    "ar": "تقدير أولي فقط."
+   },
+   "sendEst": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "estWa": {
+    "en": "Send on WhatsApp",
+    "ar": "إرسال عبر واتساب"
+   },
+   "estMail": {
+    "en": "Send by email",
+    "ar": "إرسال بالبريد"
+   },
+   "estReset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "fewer": {
+    "en": "remove one",
+    "ar": "إنقاص واحد"
+   },
+   "more": {
+    "en": "add one",
+    "ar": "إضافة واحد"
+   },
+   "signCap": {
+    "en": "Authorised signature",
+    "ar": "التوقيع المعتمد"
+   },
+   "signX": {
+    "en": "x",
+    "ar": "x"
+   },
+   "receipt": {
+    "en": "Receipt of enquiry",
+    "ar": "إيصال استفسار"
+   },
+   "rWhatsApp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "rEmail": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "rGithub": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "rLinkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "rPhone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "btnWhatsApp": {
+    "en": "Message on WhatsApp",
+    "ar": "راسلني على واتساب"
+   },
+   "btnEmail": {
+    "en": "Send an email",
+    "ar": "أرسل بريداً"
+   },
+   "sendMsg": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "receiptNote": {
+    "en": "Please retain this receipt for your records.",
+    "ar": "يُرجى الاحتفاظ بهذا الإيصال لسجلاتك."
+   }
+  },
+  "tokens": [
+   {
+    "var": "--cobalt",
+    "label": {
+     "en": "Accent",
+     "ar": "اللون المميز"
+    },
+    "default": "#2F5FD0"
+   },
+   {
+    "var": "--cobalt-t",
+    "label": {
+     "en": "Accent text and hover",
+     "ar": "نص اللون المميز"
+    },
+    "default": "#2250BC"
+   },
+   {
+    "var": "--ink",
+    "label": {
+     "en": "Ink (header, footer, text)",
+     "ar": "الحبر (الرأس والتذييل والنص)"
+    },
+    "default": "#0B1628"
+   },
+   {
+    "var": "--paper",
+    "label": {
+     "en": "Page paper",
+     "ar": "ورق الصفحة"
+    },
+    "default": "#EEF2F9"
+   },
+   {
+    "var": "--t1",
+    "label": {
+     "en": "Second sheet tint",
+     "ar": "لون الورقة الثانية"
+    },
+    "default": "#E6EDF9"
+   },
+   {
+    "var": "--t2",
+    "label": {
+     "en": "Third sheet tint",
+     "ar": "لون الورقة الثالثة"
+    },
+    "default": "#D8E3F6"
+   }
+  ]
+ },
+ "guilloche": {
+  "ui": {
+   "skip": {
+    "en": "Skip to content",
+    "ar": "تخطَّ إلى المحتوى"
+   },
+   "brand.role": {
+    "en": "Systems Engineer / مهندس أنظمة",
+    "ar": "Systems Engineer / مهندس أنظمة"
+   },
+   "serial": {
+    "en": "No. 2026-0014",
+    "ar": "No. 2026-0014"
+   },
+   "micro.role": {
+    "en": "SYSTEMS ENGINEER",
+    "ar": "مهندس أنظمة"
+   },
+   "nav.aria": {
+    "en": "Sections",
+    "ar": "الأقسام"
+   },
+   "uv.label": {
+    "en": "UV lamp",
+    "ar": "مصباح UV"
+   },
+   "menu.label": {
+    "en": "Menu",
+    "ar": "القائمة"
+   },
+   "lang.toggle": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "lamp.hint": {
+    "en": "UV lamp: move the pointer to reveal the hidden microtext and watermark",
+    "ar": "مصباح UV: حرّك المؤشر لتكشف النص الدقيق المخفي والعلامة المائية"
+   },
+   "lamp.hintTouch": {
+    "en": "UV lamp: drag a finger across the document",
+    "ar": "مصباح UV: مرّر إصبعك على الوثيقة"
+   },
+   "fact.years": {
+    "en": "years of experience",
+    "ar": "سنوات من الخبرة"
+   },
+   "fact.apps": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "skills.aria": {
+    "en": "Domains",
+    "ar": "المجالات"
+   },
+   "present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "proj.role": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "proj.highlights": {
+    "en": "Highlights",
+    "ar": "أبرز النقاط"
+   },
+   "proj.stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "proj.close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "proj.discuss": {
+    "en": "Discuss a similar system",
+    "ar": "ناقش نظاماً مشابهاً"
+   },
+   "proj.discussMsg": {
+    "en": "I would like to discuss a system similar to this project.",
+    "ar": "أرغب في مناقشة نظام مشابه لهذا المشروع."
+   },
+   "log.courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "log.languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "svc.includes": {
+    "en": "Includes",
+    "ar": "يشمل"
+   },
+   "svc.guide": {
+    "en": "Download the price guide (PDF)",
+    "ar": "تنزيل دليل الأسعار (PDF)"
+   },
+   "est.sub": {
+    "en": "Estimator",
+    "ar": "حاسبة التكلفة"
+   },
+   "est.title": {
+    "en": "Build your quote",
+    "ar": "ابنِ عرض السعر"
+   },
+   "est.pick": {
+    "en": "Choose one",
+    "ar": "اختر واحداً"
+   },
+   "est.none": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "est.requires": {
+    "en": "Requires",
+    "ar": "يتطلب"
+   },
+   "est.requiresGeneric": {
+    "en": "Choose a required option first.",
+    "ar": "اختر الخيار المطلوب أولاً."
+   },
+   "est.total": {
+    "en": "Estimated total",
+    "ar": "الإجمالي التقريبي"
+   },
+   "est.decrease": {
+    "en": "Decrease",
+    "ar": "إنقاص"
+   },
+   "est.increase": {
+    "en": "Increase",
+    "ar": "زيادة"
+   },
+   "est.reset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "est.subject": {
+    "en": "Project estimate",
+    "ar": "تقدير مشروع"
+   },
+   "cert.sub": {
+    "en": "Quote certificate",
+    "ar": "شهادة عرض سعر"
+   },
+   "cert.empty": {
+    "en": "Choose what you need on the left, then issue the certificate. Its serial number and seal appear here.",
+    "ar": "اختر ما تحتاجه من القائمة ثم أصدر الشهادة. يظهر هنا رقمها التسلسلي وختمها."
+   },
+   "cert.draft": {
+    "en": "Draft, not issued yet",
+    "ar": "مسودة، لم تصدر بعد"
+   },
+   "cert.issued": {
+    "en": "Issued",
+    "ar": "تاريخ الإصدار"
+   },
+   "cert.issue": {
+    "en": "Issue quote certificate",
+    "ar": "أصدر شهادة عرض السعر"
+   },
+   "cert.prefix": {
+    "en": "QC",
+    "ar": "QC"
+   },
+   "cert.seal": {
+    "en": "QUOTE CERTIFICATE",
+    "ar": "شهادة عرض سعر"
+   },
+   "cert.live": {
+    "en": "Quote certificate issued",
+    "ar": "تم إصدار شهادة عرض السعر"
+   },
+   "cert.range": {
+    "en": "Total range",
+    "ar": "النطاق الإجمالي"
+   },
+   "cert.subtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "cert.note": {
+    "en": "Indicative range for planning.",
+    "ar": "نطاق تقريبي للتخطيط."
+   },
+   "cert.send": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "cert.wa": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "cert.mail": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "contact.whatsapp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "contact.email": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+   },
+   "contact.phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "contact.github": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "contact.linkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "msg.button": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--ink",
+    "label": {
+     "en": "Background ink",
+     "ar": "لون الخلفية"
+    },
+    "default": "#060B18"
+   },
+   {
+    "var": "--cobalt",
+    "label": {
+     "en": "Accent",
+     "ar": "اللون المميز"
+    },
+    "default": "#2F5FD0"
+   },
+   {
+    "var": "--blue",
+    "label": {
+     "en": "Engraving line",
+     "ar": "لون خطوط النقش"
+    },
+    "default": "#6E95F0"
+   },
+   {
+    "var": "--ice",
+    "label": {
+     "en": "Highlight",
+     "ar": "لون الإبراز"
+    },
+    "default": "#CFE0FF"
+   },
+   {
+    "var": "--text",
+    "label": {
+     "en": "Body text",
+     "ar": "لون النص"
+    },
+    "default": "#E8F0FF"
+   },
+   {
+    "var": "--muted",
+    "label": {
+     "en": "Secondary text",
+     "ar": "لون النص الثانوي"
+    },
+    "default": "#A9BBE2"
+   }
+  ]
+ },
+ "bench": {
+  "ui": {
+   "doc.title": {
+    "en": "Signal Bench",
+    "ar": "منصة القياس"
+   },
+   "skip": {
+    "en": "Skip to content",
+    "ar": "انتقل إلى المحتوى"
+   },
+   "nav.channels": {
+    "en": "Channels",
+    "ar": "القنوات"
+   },
+   "lang.btn": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "hero.hint": {
+    "en": "Move the pointer up and down, or drag the T marker, until the trace locks.",
+    "ar": "حرّك المؤشر للأعلى والأسفل أو اسحب العلامة T حتى تثبت الموجة."
+   },
+   "knob.input": {
+    "en": "Input",
+    "ar": "المدخل"
+   },
+   "knob.inputAria": {
+    "en": "Language input: CH1 English or CH2 Arabic",
+    "ar": "مدخل اللغة: القناة 1 إنجليزي أو القناة 2 عربي"
+   },
+   "knob.trig": {
+    "en": "Trig level",
+    "ar": "مستوى القدح"
+   },
+   "read.level": {
+    "en": "Level",
+    "ar": "المستوى"
+   },
+   "read.state": {
+    "en": "State",
+    "ar": "الحالة"
+   },
+   "state.armed": {
+    "en": "Armed",
+    "ar": "بانتظار الإشارة"
+   },
+   "state.locked": {
+    "en": "Locked",
+    "ar": "مثبّت"
+   },
+   "about.tag": {
+    "en": "Readouts",
+    "ar": "قراءات"
+   },
+   "fact.years": {
+    "en": "Years of experience",
+    "ar": "سنوات الخبرة"
+   },
+   "fact.apps": {
+    "en": "Custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "sk.hint": {
+    "en": "Toggle a domain to put its trace on the graticule.",
+    "ar": "فعّل مجالاً لعرض موجته على الشبكة."
+   },
+   "sk.overlay": {
+    "en": "Overlay",
+    "ar": "تراكب"
+   },
+   "sk.all": {
+    "en": "All",
+    "ar": "الكل"
+   },
+   "sk.clear": {
+    "en": "Clear",
+    "ar": "مسح"
+   },
+   "sk.none": {
+    "en": "No trace armed",
+    "ar": "لا توجد موجة مفعّلة"
+   },
+   "sk.active": {
+    "en": "active",
+    "ar": "نشط"
+   },
+   "sk.spread": {
+    "en": "Spread",
+    "ar": "موزّع"
+   },
+   "sk.empty": {
+    "en": "No domains listed yet.",
+    "ar": "لا توجد مجالات بعد."
+   },
+   "sk.list": {
+    "en": "Skills",
+    "ar": "المهارات"
+   },
+   "pj.timebase": {
+    "en": "Timebase",
+    "ar": "القاعدة الزمنية"
+   },
+   "pj.timebaseAria": {
+    "en": "Project selector, timebase knob",
+    "ar": "اختيار المشروع، مفتاح القاعدة الزمنية"
+   },
+   "pj.none": {
+    "en": "No signal",
+    "ar": "لا توجد إشارة"
+   },
+   "pj.empty": {
+    "en": "No projects to show yet. Check back soon.",
+    "ar": "لا توجد مشاريع للعرض بعد. عد لاحقاً."
+   },
+   "pj.open": {
+    "en": "Open details",
+    "ar": "فتح التفاصيل"
+   },
+   "pj.code": {
+    "en": "Code",
+    "ar": "الرمز"
+   },
+   "pj.years": {
+    "en": "Years",
+    "ar": "السنوات"
+   },
+   "pj.sector": {
+    "en": "Sector",
+    "ar": "القطاع"
+   },
+   "pj.role": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "pj.stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "pj.highlights": {
+    "en": "Highlights",
+    "ar": "أبرز النقاط"
+   },
+   "pj.close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "pj.prev": {
+    "en": "Previous",
+    "ar": "السابق"
+   },
+   "pj.next": {
+    "en": "Next",
+    "ar": "التالي"
+   },
+   "pj.present": {
+    "en": "present",
+    "ar": "حتى الآن"
+   },
+   "log.cap": {
+    "en": "CAP",
+    "ar": "CAP"
+   },
+   "log.rec": {
+    "en": "Rec",
+    "ar": "جارٍ"
+   },
+   "log.captures": {
+    "en": "captures",
+    "ar": "تسجيلات"
+   },
+   "log.empty": {
+    "en": "No entries to show yet.",
+    "ar": "لا توجد بنود للعرض بعد."
+   },
+   "log.courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "log.languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "sv.code": {
+    "en": "Code",
+    "ar": "الرمز"
+   },
+   "sv.service": {
+    "en": "Service",
+    "ar": "الخدمة"
+   },
+   "sv.range": {
+    "en": "Price",
+    "ar": "السعر"
+   },
+   "sv.includes": {
+    "en": "Includes",
+    "ar": "يشمل"
+   },
+   "sv.empty": {
+    "en": "No services are listed right now. Send a message to discuss your project.",
+    "ar": "لا توجد خدمات معروضة حالياً. أرسل رسالة لنناقش مشروعك."
+   },
+   "est.title": {
+    "en": "Estimator",
+    "ar": "المقدّر"
+   },
+   "est.note": {
+    "en": "Indicative range",
+    "ar": "نطاق تقديري"
+   },
+   "est.min": {
+    "en": "Min",
+    "ar": "الأدنى"
+   },
+   "est.max": {
+    "en": "Max",
+    "ar": "الأعلى"
+   },
+   "est.total": {
+    "en": "Estimated total",
+    "ar": "الإجمالي التقديري"
+   },
+   "est.subtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "est.choose": {
+    "en": "Select one",
+    "ar": "اختر واحداً"
+   },
+   "est.none": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "est.off": {
+    "en": "Off",
+    "ar": "مطفأ"
+   },
+   "est.on": {
+    "en": "On",
+    "ar": "يعمل"
+   },
+   "est.needs": {
+    "en": "Locked: pick the option it depends on first.",
+    "ar": "مقفل: اختر الخيار الذي يعتمد عليه أولاً."
+   },
+   "est.open": {
+    "en": "open",
+    "ar": "مفتوح"
+   },
+   "est.send": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "est.wa": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "est.mail": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "est.reset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "est.empty": {
+    "en": "Pick at least one item to see an estimate.",
+    "ar": "اختر بنداً واحداً على الأقل لترى التقدير."
+   },
+   "est.subject": {
+    "en": "Project estimate request",
+    "ar": "طلب تقدير مشروع"
+   },
+   "ct.tag": {
+    "en": "Probe",
+    "ar": "المجس"
+   },
+   "ct.wa": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "ct.em": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "ct.gh": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "ct.li": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "ct.call": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "ct.message": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--ph",
+    "label": {
+     "en": "Phosphor",
+     "ar": "لون الإشارة"
+    },
+    "default": "#6E95F0"
+   },
+   {
+    "var": "--ph-ice",
+    "label": {
+     "en": "Phosphor highlight",
+     "ar": "لون الإبراز"
+    },
+    "default": "#B9CCF8"
+   },
+   {
+    "var": "--ph-dim",
+    "label": {
+     "en": "Phosphor deep",
+     "ar": "لون الإشارة العميق"
+    },
+    "default": "#3A5FB8"
+   },
+   {
+    "var": "--amber",
+    "label": {
+     "en": "Warning amber",
+     "ar": "كهرماني للتنبيه"
+    },
+    "default": "#E8A33D"
+   },
+   {
+    "var": "--bench",
+    "label": {
+     "en": "Bench background",
+     "ar": "خلفية المنضدة"
+    },
+    "default": "#0A0C11"
+   },
+   {
+    "var": "--glass",
+    "label": {
+     "en": "Screen glass",
+     "ar": "زجاج الشاشة"
+    },
+    "default": "#07090D"
+   }
+  ]
+ },
+ "cinematic": {
+  "ui": {
+   "menu": {
+    "en": "Menu",
+    "ar": "القائمة"
+   },
+   "close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "domains": {
+    "en": "Domains",
+    "ar": "مجالات العمل"
+   },
+   "domain.skills": {
+    "en": "Skills in this domain",
+    "ar": "المهارات في هذا المجال"
+   },
+   "project.open": {
+    "en": "View project",
+    "ar": "عرض المشروع"
+   },
+   "project.discuss": {
+    "en": "Discuss a similar project",
+    "ar": "ناقش مشروعاً مماثلاً"
+   },
+   "project.hello": {
+    "en": "Hello Ahmed, I would like to discuss a project like:",
+    "ar": "مرحباً أحمد، أودّ مناقشة مشروع مثل:"
+   },
+   "project.role": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "project.stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "about.years": {
+    "en": "years of experience",
+    "ar": "سنوات من الخبرة"
+   },
+   "about.erp": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "log.courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "log.languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "log.present": {
+    "en": "present",
+    "ar": "الآن"
+   },
+   "est.title": {
+    "en": "Estimate a project",
+    "ar": "قدّر تكلفة مشروعك"
+   },
+   "est.none": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "est.requires": {
+    "en": "Needs: {x}",
+    "ar": "يتطلب: {x}"
+   },
+   "est.total": {
+    "en": "Estimated total",
+    "ar": "الإجمالي التقديري"
+   },
+   "est.send": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "est.whatsapp": {
+    "en": "Send on WhatsApp",
+    "ar": "إرسال عبر واتساب"
+   },
+   "est.email": {
+    "en": "Send by email",
+    "ar": "إرسال بالبريد"
+   },
+   "est.reset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "est.dec": {
+    "en": "Decrease",
+    "ar": "إنقاص"
+   },
+   "est.inc": {
+    "en": "Increase",
+    "ar": "زيادة"
+   },
+   "est.empty": {
+    "en": "Pick at least one item to see an estimate.",
+    "ar": "اختر بنداً واحداً على الأقل لترى التقدير."
+   },
+   "est.subject": {
+    "en": "Project estimate request",
+    "ar": "طلب تقدير مشروع"
+   },
+   "cta.chat": {
+    "en": "Start a chat",
+    "ar": "ابدأ محادثة"
+   },
+   "cta.whatsapp": {
+    "en": "Message on WhatsApp",
+    "ar": "راسلني على واتساب"
+   },
+   "cta.message": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "link.email": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+   },
+   "link.github": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "link.linkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "link.phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "link.whatsapp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "nav.aria": {
+    "en": "Sections",
+    "ar": "الأقسام"
+   },
+   "skip": {
+    "en": "Skip to content",
+    "ar": "انتقل إلى المحتوى"
+   },
+   "lang.label": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "lang.aria": {
+    "en": "Switch to Arabic",
+    "ar": "التبديل إلى الإنجليزية"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--bg",
+    "label": {
+     "en": "Background",
+     "ar": "الخلفية"
+    },
+    "default": "#05070D"
+   },
+   {
+    "var": "--bg2",
+    "label": {
+     "en": "Panels",
+     "ar": "اللوحات"
+    },
+    "default": "#0A0F1A"
+   },
+   {
+    "var": "--fg",
+    "label": {
+     "en": "Text",
+     "ar": "النص"
+    },
+    "default": "#F2F5FA"
+   },
+   {
+    "var": "--c",
+    "label": {
+     "en": "Cobalt",
+     "ar": "الكوبالت"
+    },
+    "default": "#2F5FD0"
+   },
+   {
+    "var": "--c2",
+    "label": {
+     "en": "Bright accent",
+     "ar": "اللون المميز"
+    },
+    "default": "#6E95F0"
+   }
+  ]
+ },
+ "blueprint": {
+  "ui": {
+   "a11y.skip": {
+    "en": "Skip to content",
+    "ar": "انتقل إلى المحتوى"
+   },
+   "nav.aria": {
+    "en": "Sections",
+    "ar": "الأقسام"
+   },
+   "nav.menu": {
+    "en": "Index",
+    "ar": "الفهرس"
+   },
+   "brand.role": {
+    "en": "Systems Engineer",
+    "ar": "مهندس أنظمة"
+   },
+   "lang.btn": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "lang.aria": {
+    "en": "Switch to Arabic",
+    "ar": "التبديل إلى الإنجليزية"
+   },
+   "plate.title": {
+    "en": "Warren truss under a movable load. Drag the block to move the load.",
+    "ar": "جسر معدني من نوع وارن تحت حمل متحرك. اسحب الكتلة لتحريك الحمل."
+   },
+   "plate.forces": {
+    "en": "Member forces",
+    "ar": "قوى العناصر"
+   },
+   "plate.tension": {
+    "en": "Tension",
+    "ar": "شد"
+   },
+   "plate.compression": {
+    "en": "Compression",
+    "ar": "ضغط"
+   },
+   "plate.hint": {
+    "en": "Drag the block or use the arrow keys. Down adds load.",
+    "ar": "اسحب الكتلة أو استخدم مفاتيح الأسهم. السهم لأسفل يزيد الحمل."
+   },
+   "plate.exag": {
+    "en": "Deflection is drawn {n} times larger.",
+    "ar": "الهبوط مرسوم مكبّراً {n} مرة."
+   },
+   "plate.loads": {
+    "en": "Load and reactions",
+    "ar": "الحمل وردود الأفعال"
+   },
+   "plate.load": {
+    "en": "Load",
+    "ar": "الحمل"
+   },
+   "plate.pos": {
+    "en": "Position",
+    "ar": "الموضع"
+   },
+   "plate.reaction": {
+    "en": "Reaction",
+    "ar": "رد الفعل"
+   },
+   "plate.sag": {
+    "en": "Deflection",
+    "ar": "الهبوط"
+   },
+   "plate.hover": {
+    "en": "Hover a member",
+    "ar": "مرّر على عنصر"
+   },
+   "plate.kBot": {
+    "en": "bottom chord",
+    "ar": "الوتر السفلي"
+   },
+   "plate.kTop": {
+    "en": "top chord",
+    "ar": "الوتر العلوي"
+   },
+   "plate.kDia": {
+    "en": "diagonal",
+    "ar": "عنصر قطري"
+   },
+   "plate.kPost": {
+    "en": "king post",
+    "ar": "العمود المركزي"
+   },
+   "plate.sliderLabel": {
+    "en": "Load point",
+    "ar": "نقطة الحمل"
+   },
+   "plate.sliderText": {
+    "en": "Load {p} kN at {x} L",
+    "ar": "الحمل {p} كيلونيوتن عند {x} L"
+   },
+   "tb.label": {
+    "en": "Title block",
+    "ar": "جدول بيانات اللوحة"
+   },
+   "tb.name": {
+    "en": "Name",
+    "ar": "الاسم"
+   },
+   "tb.disc": {
+    "en": "Discipline",
+    "ar": "التخصص"
+   },
+   "tb.date": {
+    "en": "Date",
+    "ar": "التاريخ"
+   },
+   "about.dim": {
+    "en": "general notes",
+    "ar": "ملاحظات عامة"
+   },
+   "about.notes": {
+    "en": "General notes",
+    "ar": "ملاحظات عامة"
+   },
+   "about.years": {
+    "en": "years of experience",
+    "ar": "سنوات من الخبرة"
+   },
+   "about.apps": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "skills.symbol": {
+    "en": "Symbol",
+    "ar": "الرمز"
+   },
+   "skills.domain": {
+    "en": "Domain",
+    "ar": "المجال"
+   },
+   "skills.count": {
+    "en": "{n} symbols",
+    "ar": "{n} رموز"
+   },
+   "skills.parts": {
+    "en": "Components",
+    "ar": "المكوّنات"
+   },
+   "proj.count": {
+    "en": "{n} details",
+    "ar": "{n} تفاصيل"
+   },
+   "proj.open": {
+    "en": "Open section view",
+    "ar": "افتح المقطع التفصيلي"
+   },
+   "proj.section": {
+    "en": "Section view",
+    "ar": "مقطع تفصيلي"
+   },
+   "proj.close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "proj.role": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "proj.summary": {
+    "en": "Summary",
+    "ar": "الملخص"
+   },
+   "proj.highlights": {
+    "en": "Highlights",
+    "ar": "أبرز النقاط"
+   },
+   "proj.stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "proj.present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "proj.empty": {
+    "en": "No details are published yet.",
+    "ar": "لا توجد تفاصيل منشورة بعد."
+   },
+   "log.count": {
+    "en": "{n} revisions",
+    "ar": "{n} مراجعات"
+   },
+   "log.label": {
+    "en": "Revision table",
+    "ar": "جدول المراجعات"
+   },
+   "log.rev": {
+    "en": "Rev",
+    "ar": "المراجعة"
+   },
+   "log.period": {
+    "en": "Period",
+    "ar": "الفترة"
+   },
+   "log.desc": {
+    "en": "Description",
+    "ar": "الوصف"
+   },
+   "log.org": {
+    "en": "Organisation",
+    "ar": "الجهة"
+   },
+   "log.present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "log.courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "log.languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "svc.count": {
+    "en": "{n} items",
+    "ar": "{n} بنود"
+   },
+   "price.title": {
+    "en": "Schedule of rates",
+    "ar": "جدول الأسعار"
+   },
+   "price.label": {
+    "en": "Schedule of rates",
+    "ar": "جدول الأسعار"
+   },
+   "price.item": {
+    "en": "Item",
+    "ar": "البند"
+   },
+   "price.desc": {
+    "en": "Description",
+    "ar": "الوصف"
+   },
+   "price.rate": {
+    "en": "Rate",
+    "ar": "السعر"
+   },
+   "price.includes": {
+    "en": "Includes",
+    "ar": "يشمل"
+   },
+   "price.empty": {
+    "en": "No rates are published yet.",
+    "ar": "لا توجد أسعار منشورة بعد."
+   },
+   "price.guide": {
+    "en": "Price guide (PDF)",
+    "ar": "دليل الأسعار (PDF)"
+   },
+   "est.title": {
+    "en": "Bill of materials",
+    "ar": "جدول الكميات"
+   },
+   "est.label": {
+    "en": "Bill of materials",
+    "ar": "جدول الكميات"
+   },
+   "est.item": {
+    "en": "Item",
+    "ar": "البند"
+   },
+   "est.desc": {
+    "en": "Description",
+    "ar": "الوصف"
+   },
+   "est.rate": {
+    "en": "Rate",
+    "ar": "السعر"
+   },
+   "est.qty": {
+    "en": "Qty",
+    "ar": "الكمية"
+   },
+   "est.amount": {
+    "en": "Amount",
+    "ar": "المبلغ"
+   },
+   "est.total": {
+    "en": "Total",
+    "ar": "الإجمالي"
+   },
+   "est.totalSub": {
+    "en": "Estimated range",
+    "ar": "النطاق التقديري"
+   },
+   "est.subtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "est.discount": {
+    "en": "Discount",
+    "ar": "خصم"
+   },
+   "est.vat": {
+    "en": "VAT",
+    "ar": "ضريبة القيمة المضافة"
+   },
+   "est.none": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "est.chooseOne": {
+    "en": "Choose one",
+    "ar": "اختر واحداً"
+   },
+   "est.needs": {
+    "en": "Needs: {x}",
+    "ar": "يتطلب: {x}"
+   },
+   "est.less": {
+    "en": "Remove one",
+    "ar": "إنقاص واحد"
+   },
+   "est.more": {
+    "en": "Add one",
+    "ar": "إضافة واحد"
+   },
+   "est.on": {
+    "en": "Included",
+    "ar": "مضمّن"
+   },
+   "est.off": {
+    "en": "Not included",
+    "ar": "غير مضمّن"
+   },
+   "est.reset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "est.empty": {
+    "en": "Pick at least one item to see an estimate.",
+    "ar": "اختر بنداً واحداً على الأقل لترى التقدير."
+   },
+   "est.send": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "est.wa": {
+    "en": "Send on WhatsApp",
+    "ar": "إرسال عبر واتساب"
+   },
+   "est.mail": {
+    "en": "Send by email",
+    "ar": "إرسال بالبريد"
+   },
+   "est.subject": {
+    "en": "Project estimate",
+    "ar": "تقدير مشروع"
+   },
+   "contact.dim": {
+    "en": "schedule",
+    "ar": "جدول التواصل"
+   },
+   "contact.wa": {
+    "en": "Message on WhatsApp",
+    "ar": "راسلني على واتساب"
+   },
+   "contact.send": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "contact.waLabel": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "contact.emailLabel": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "contact.ghLabel": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "contact.liLabel": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "contact.phLabel": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--blue",
+    "label": {
+     "en": "Plate blue",
+     "ar": "أزرق اللوحة"
+    },
+    "default": "#0F3A9A"
+   },
+   {
+    "var": "--blue-d",
+    "label": {
+     "en": "Panel blue",
+     "ar": "أزرق اللوحات"
+    },
+    "default": "#0B2D7A"
+   },
+   {
+    "var": "--blue-dd",
+    "label": {
+     "en": "Deep blue",
+     "ar": "الأزرق الداكن"
+    },
+    "default": "#082363"
+   },
+   {
+    "var": "--ink",
+    "label": {
+     "en": "Linework",
+     "ar": "لون الخطوط"
+    },
+    "default": "#EAF1FF"
+   },
+   {
+    "var": "--ink-2",
+    "label": {
+     "en": "Secondary text",
+     "ar": "النص الثانوي"
+    },
+    "default": "#BCCCF0"
+   },
+   {
+    "var": "--key",
+    "label": {
+     "en": "Keystone accent",
+     "ar": "لون حجر الزاوية"
+    },
+    "default": "#2F5FD0"
+   }
+  ]
+ },
+ "broadside": {
+  "ui": {
+   "skip": {
+    "en": "Skip to content",
+    "ar": "تخطَّ إلى المحتوى"
+   },
+   "nav.aria": {
+    "en": "Primary",
+    "ar": "التنقل الرئيسي"
+   },
+   "lang.switch": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "lang.aria": {
+    "en": "Switch to Arabic",
+    "ar": "التبديل إلى الإنجليزية"
+   },
+   "message.button": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "msg.subject": {
+    "en": "Project estimate request",
+    "ar": "طلب تقدير مشروع"
+   },
+   "est.reset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "est.sendEmail": {
+    "en": "Send by email",
+    "ar": "إرسال بالبريد"
+   },
+   "est.sendWhatsapp": {
+    "en": "Send on WhatsApp",
+    "ar": "إرسال عبر واتساب"
+   },
+   "est.increase": {
+    "en": "Increase",
+    "ar": "زيادة"
+   },
+   "est.decrease": {
+    "en": "Decrease",
+    "ar": "إنقاص"
+   },
+   "log.courses": {
+    "en": "Courses & certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "log.languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "log.present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "projects.role": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "projects.stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "projects.close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "services.guide": {
+    "en": "Download the price guide (PDF)",
+    "ar": "تنزيل دليل الأسعار (PDF)"
+   },
+   "hero.repress": {
+    "en": "Pull again",
+    "ar": "اسحب من جديد"
+   },
+   "about.years": {
+    "en": "years of experience",
+    "ar": "سنوات من الخبرة"
+   },
+   "about.apps": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "skills.domains": {
+    "en": "domains",
+    "ar": "مجالات"
+   },
+   "skills.inDomain": {
+    "en": "Skills in",
+    "ar": "مهارات"
+   },
+   "skills.none": {
+    "en": "No skills listed for this domain yet.",
+    "ar": "لا توجد مهارات مدرجة لهذا المجال بعد."
+   },
+   "projects.discuss": {
+    "en": "Ask about a similar system",
+    "ar": "اسأل عن نظام مشابه"
+   },
+   "projects.waMsg": {
+    "en": "Hello Ahmed, I would like to discuss a system like: ",
+    "ar": "مرحباً أحمد، أريد مناقشة نظام مثل: "
+   },
+   "log.when": {
+    "en": "Dates",
+    "ar": "التاريخ"
+   },
+   "log.position": {
+    "en": "Position",
+    "ar": "المنصب"
+   },
+   "log.org": {
+    "en": "Organisation",
+    "ar": "الجهة"
+   },
+   "log.now": {
+    "en": "Now",
+    "ar": "الآن"
+   },
+   "log.edu": {
+    "en": "Education",
+    "ar": "التعليم"
+   },
+   "est.total": {
+    "en": "Estimated total",
+    "ar": "الإجمالي التقريبي"
+   },
+   "est.none": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "est.choose": {
+    "en": "Choose one",
+    "ar": "اختر واحداً"
+   },
+   "est.requires": {
+    "en": "Needs one of:",
+    "ar": "يتطلب أحد هذه:"
+   },
+   "est.send": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "est.subtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "est.selection": {
+    "en": "Your selection",
+    "ar": "اختيارك"
+   },
+   "contact.openWa": {
+    "en": "Open a chat",
+    "ar": "افتح محادثة"
+   },
+   "contact.wa": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "contact.email": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+   },
+   "contact.phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "contact.github": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "contact.linkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "contact.write": {
+    "en": "Write to me here",
+    "ar": "اكتب لي هنا"
+   },
+   "foot.top": {
+    "en": "Back to top",
+    "ar": "إلى الأعلى"
+   },
+   "title.suffix": {
+    "en": "Broadside Poster",
+    "ar": "ملصق الحروف الضخمة"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--paper",
+    "label": {
+     "en": "Paper",
+     "ar": "لون الورق"
+    },
+    "default": "#ECEEF2"
+   },
+   {
+    "var": "--ink",
+    "label": {
+     "en": "Ink",
+     "ar": "لون الحبر"
+    },
+    "default": "#0A0C10"
+   },
+   {
+    "var": "--cobalt",
+    "label": {
+     "en": "Overprint",
+     "ar": "لون الطبقة الثانية"
+    },
+    "default": "#2F5FD0"
+   },
+   {
+    "var": "--cobalt-lite",
+    "label": {
+     "en": "Overprint on dark",
+     "ar": "الطبقة الثانية على الداكن"
+    },
+    "default": "#7C9DEB"
+   },
+   {
+    "var": "--mute",
+    "label": {
+     "en": "Secondary text",
+     "ar": "النص الثانوي"
+    },
+    "default": "#3A404C"
+   }
+  ]
+ },
+ "desktop": {
+  "ui": {
+   "skip": {
+    "en": "Skip to the desktop",
+    "ar": "انتقل إلى سطح المكتب"
+   },
+   "brand.role": {
+    "en": "Systems Engineer",
+    "ar": "مهندس أنظمة"
+   },
+   "menu.aria": {
+    "en": "Sections",
+    "ar": "الأقسام"
+   },
+   "dock.aria": {
+    "en": "Applications",
+    "ar": "التطبيقات"
+   },
+   "cmd.btn": {
+    "en": "Terminal",
+    "ar": "الطرفية"
+   },
+   "cmd.kbd": {
+    "en": "Ctrl `",
+    "ar": "Ctrl `"
+   },
+   "lang.btn": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "lang.aria": {
+    "en": "Switch language to Arabic",
+    "ar": "تغيير اللغة إلى الإنجليزية"
+   },
+   "win.close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "win.min": {
+    "en": "Minimize",
+    "ar": "تصغير"
+   },
+   "win.max": {
+    "en": "Maximize",
+    "ar": "تكبير"
+   },
+   "win.restore": {
+    "en": "Restore",
+    "ar": "استعادة"
+   },
+   "win.resize": {
+    "en": "Resize window",
+    "ar": "تغيير حجم النافذة"
+   },
+   "win.welcome": {
+    "en": "Welcome",
+    "ar": "مرحباً"
+   },
+   "win.terminal": {
+    "en": "Terminal",
+    "ar": "الطرفية"
+   },
+   "hint.pointer": {
+    "en": "Every section is a window. Drag it by its title bar, minimise it to the dock, or press Ctrl ` for the terminal.",
+    "ar": "كل قسم هنا نافذة. اسحبها من شريطها العلوي، أو صغّرها إلى الشريط السفلي، أو اضغط Ctrl ` لفتح الطرفية."
+   },
+   "hint.touch": {
+    "en": "Every section is an app. Tap an icon below to open it, or open the terminal and type help.",
+    "ar": "كل قسم هنا تطبيق. المس أيقونة في الأسفل لفتحه، أو افتح الطرفية واكتب help."
+   },
+   "widget.aria": {
+    "en": "Status",
+    "ar": "الحالة"
+   },
+   "c.whatsapp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "c.email": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "c.github": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "c.linkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "c.phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "c.send": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "about.notes": {
+    "en": "Notes",
+    "ar": "ملاحظات"
+   },
+   "about.years": {
+    "en": "years of experience",
+    "ar": "سنوات من الخبرة"
+   },
+   "about.apps": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "skills.hint": {
+    "en": "Hover or select a domain to read what it covers.",
+    "ar": "مرّر المؤشر أو اختر مجالاً لقراءة ما يشمله."
+   },
+   "skills.tools": {
+    "en": "Tools in this domain",
+    "ar": "أدوات هذا المجال"
+   },
+   "skills.empty": {
+    "en": "No skills are listed yet.",
+    "ar": "لا توجد مهارات معروضة بعد."
+   },
+   "projects.items": {
+    "en": "items",
+    "ar": "عناصر"
+   },
+   "projects.getInfo": {
+    "en": "Get info",
+    "ar": "عرض التفاصيل"
+   },
+   "projects.info": {
+    "en": "Info",
+    "ar": "التفاصيل"
+   },
+   "projects.done": {
+    "en": "Done",
+    "ar": "تم"
+   },
+   "projects.role": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "projects.sector": {
+    "en": "Sector",
+    "ar": "القطاع"
+   },
+   "projects.period": {
+    "en": "Period",
+    "ar": "الفترة"
+   },
+   "projects.summary": {
+    "en": "Summary",
+    "ar": "الملخص"
+   },
+   "projects.highlights": {
+    "en": "Highlights",
+    "ar": "أبرز النقاط"
+   },
+   "projects.stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "projects.empty": {
+    "en": "No projects are shown right now. Check back soon.",
+    "ar": "لا توجد مشاريع معروضة حالياً. عد قريباً."
+   },
+   "time.present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "time.current": {
+    "en": "Current",
+    "ar": "الحالي"
+   },
+   "log.courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "log.languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "log.empty": {
+    "en": "No experience entries yet.",
+    "ar": "لا توجد بنود خبرة بعد."
+   },
+   "services.priceList": {
+    "en": "Price list",
+    "ar": "قائمة الأسعار"
+   },
+   "services.estimator": {
+    "en": "Estimator",
+    "ar": "المقدّر"
+   },
+   "services.items": {
+    "en": "items",
+    "ar": "عناصر"
+   },
+   "services.includes": {
+    "en": "Includes",
+    "ar": "يشمل"
+   },
+   "services.guide": {
+    "en": "Download the price guide (PDF)",
+    "ar": "تنزيل دليل الأسعار (PDF)"
+   },
+   "services.empty": {
+    "en": "No prices are published yet. Send a message for a quote.",
+    "ar": "لم تُنشر أسعار بعد. أرسل رسالة للحصول على عرض."
+   },
+   "est.label": {
+    "en": "Estimated total",
+    "ar": "الإجمالي التقديري"
+   },
+   "est.none": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "est.pickOne": {
+    "en": "Choose one",
+    "ar": "اختر واحداً"
+   },
+   "est.requires": {
+    "en": "Choose the option this depends on first.",
+    "ar": "اختر الخيار الذي يعتمد عليه أولاً."
+   },
+   "est.estimate": {
+    "en": "Estimate",
+    "ar": "التقدير"
+   },
+   "est.subtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "est.total": {
+    "en": "Total",
+    "ar": "الإجمالي"
+   },
+   "est.send": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "est.whatsapp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "est.email": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "est.reset": {
+    "en": "Reset",
+    "ar": "إعادة"
+   },
+   "est.add": {
+    "en": "Add to estimate",
+    "ar": "أضف إلى التقدير"
+   },
+   "est.inc": {
+    "en": "Add",
+    "ar": "زيادة"
+   },
+   "est.dec": {
+    "en": "Remove",
+    "ar": "إنقاص"
+   },
+   "msg.placeholder": {
+    "en": "Write a message",
+    "ar": "اكتب رسالة"
+   },
+   "msg.label": {
+    "en": "Message to Ahmed",
+    "ar": "رسالة إلى أحمد"
+   },
+   "msg.default": {
+    "en": "Hello Ahmed, I would like to discuss a project.",
+    "ar": "مرحباً أحمد، أود مناقشة مشروع."
+   },
+   "msg.subject": {
+    "en": "Project inquiry",
+    "ar": "استفسار عن مشروع"
+   },
+   "term.prompt": {
+    "en": "visitor@ahmed:~$",
+    "ar": "visitor@ahmed:~$"
+   },
+   "term.hello": {
+    "en": "Type help to list the commands. Tab completes, the up arrow recalls history.",
+    "ar": "اكتب help لعرض الأوامر. زر Tab يُكمل الأمر، والسهم لأعلى يستدعي السجل."
+   },
+   "term.input": {
+    "en": "Terminal command",
+    "ar": "أمر الطرفية"
+   },
+   "term.notFound": {
+    "en": "command not found:",
+    "ar": "الأمر غير موجود:"
+   },
+   "term.tryHelp": {
+    "en": "Type help to see what is available.",
+    "ar": "اكتب help لعرض الأوامر المتاحة."
+   },
+   "term.noProject": {
+    "en": "no such project:",
+    "ar": "لا يوجد مشروع بهذا الاسم:"
+   },
+   "term.noApp": {
+    "en": "no such app:",
+    "ar": "لا يوجد تطبيق بهذا الاسم:"
+   },
+   "term.opening": {
+    "en": "opening",
+    "ar": "جارٍ فتح"
+   },
+   "term.langDone": {
+    "en": "language set to",
+    "ar": "تم ضبط اللغة على"
+   },
+   "term.langUse": {
+    "en": "usage: lang ar | lang en",
+    "ar": "الاستخدام: lang ar | lang en"
+   },
+   "term.hidden": {
+    "en": "This section is not available right now.",
+    "ar": "هذا القسم غير متاح حالياً."
+   },
+   "term.noPrices": {
+    "en": "No prices are published yet.",
+    "ar": "لم تُنشر أسعار بعد."
+   },
+   "term.noEstimator": {
+    "en": "The estimator is not available.",
+    "ar": "المقدّر غير متاح."
+   },
+   "term.estHint": {
+    "en": "usage: estimate <id>[=<qty>] ... | estimate reset | estimate send",
+    "ar": "الاستخدام: estimate <id>[=<qty>] ... | estimate reset | estimate send"
+   },
+   "term.estItems": {
+    "en": "items you can add:",
+    "ar": "البنود التي يمكن إضافتها:"
+   },
+   "term.estUnknown": {
+    "en": "no such item:",
+    "ar": "لا يوجد بند بهذا الاسم:"
+   },
+   "term.estBlocked": {
+    "en": "choose its required option first:",
+    "ar": "اختر الخيار المطلوب أولاً:"
+   },
+   "term.estReset": {
+    "en": "estimate cleared",
+    "ar": "تم مسح التقدير"
+   },
+   "term.projHint": {
+    "en": "projects <id> shows one project",
+    "ar": "projects <id> يعرض مشروعاً واحداً"
+   },
+   "term.themeNow": {
+    "en": "current theme:",
+    "ar": "التصميم الحالي:"
+   },
+   "term.themeUse": {
+    "en": "usage: theme <id>",
+    "ar": "الاستخدام: theme <id>"
+   },
+   "term.themeNo": {
+    "en": "no such theme:",
+    "ar": "لا يوجد تصميم بهذا الاسم:"
+   },
+   "term.themeSame": {
+    "en": "already using",
+    "ar": "هذا هو التصميم الحالي:"
+   },
+   "term.themeSwitch": {
+    "en": "switching theme to",
+    "ar": "جارٍ تبديل التصميم إلى"
+   },
+   "term.msgOpen": {
+    "en": "opening the message form",
+    "ar": "جارٍ فتح نموذج الرسالة"
+   },
+   "term.h.help": {
+    "en": "list the commands",
+    "ar": "عرض الأوامر"
+   },
+   "term.h.about": {
+    "en": "who I am",
+    "ar": "من أنا"
+   },
+   "term.h.projects": {
+    "en": "my projects (projects <id> for one)",
+    "ar": "مشاريعي (projects <id> لمشروع واحد)"
+   },
+   "term.h.skills": {
+    "en": "domains and tools",
+    "ar": "المجالات والأدوات"
+   },
+   "term.h.log": {
+    "en": "experience and education",
+    "ar": "الخبرة والتعليم"
+   },
+   "term.h.contact": {
+    "en": "ways to reach me",
+    "ar": "طرق التواصل"
+   },
+   "term.h.price": {
+    "en": "the price list",
+    "ar": "قائمة الأسعار"
+   },
+   "term.h.estimate": {
+    "en": "build an estimate (estimate pages=3)",
+    "ar": "بناء تقدير (estimate pages=3)"
+   },
+   "term.h.message": {
+    "en": "write me a message",
+    "ar": "اكتب لي رسالة"
+   },
+   "term.h.theme": {
+    "en": "list or switch themes (theme <id>)",
+    "ar": "عرض التصاميم أو تبديلها (theme <id>)"
+   },
+   "term.h.lang": {
+    "en": "lang ar | lang en",
+    "ar": "lang ar | lang en"
+   },
+   "term.h.open": {
+    "en": "open an app (open <name>)",
+    "ar": "فتح تطبيق (open <name>)"
+   },
+   "term.h.clear": {
+    "en": "clear the screen",
+    "ar": "مسح الشاشة"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--cobalt",
+    "label": {
+     "en": "Primary",
+     "ar": "اللون الأساسي"
+    },
+    "default": "#2F5FD0"
+   },
+   {
+    "var": "--accent",
+    "label": {
+     "en": "Accent",
+     "ar": "اللون المميز"
+    },
+    "default": "#5B8DEF"
+   },
+   {
+    "var": "--ink",
+    "label": {
+     "en": "Desktop dark",
+     "ar": "لون سطح المكتب الداكن"
+    },
+    "default": "#0B1628"
+   },
+   {
+    "var": "--ink-2",
+    "label": {
+     "en": "Desktop glow",
+     "ar": "لون وهج سطح المكتب"
+    },
+    "default": "#16264A"
+   },
+   {
+    "var": "--paper",
+    "label": {
+     "en": "Window paper",
+     "ar": "لون ورق النوافذ"
+    },
+    "default": "#F4F7FD"
+   },
+   {
+    "var": "--glass-base",
+    "label": {
+     "en": "Window frame",
+     "ar": "لون إطار النوافذ"
+    },
+    "default": "#142244"
+   }
+  ]
+ },
+ "neon": {
+  "ui": {
+   "skip": {
+    "en": "Skip to content",
+    "ar": "تخطَّ إلى المحتوى"
+   },
+   "role": {
+    "en": "Systems Engineer",
+    "ar": "مهندس أنظمة"
+   },
+   "docTitle": {
+    "en": "Ahmed Alashwal | Neon Sign",
+    "ar": "Ahmed Alashwal | لافتة النيون"
+   },
+   "menu": {
+    "en": "Menu",
+    "ar": "القائمة"
+   },
+   "navLabel": {
+    "en": "Main navigation",
+    "ar": "التنقل الرئيسي"
+   },
+   "langBtn": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "langLabel": {
+    "en": "Switch to Arabic",
+    "ar": "Switch to English"
+   },
+   "flicker": {
+    "en": "Flicker",
+    "ar": "الوميض"
+   },
+   "on": {
+    "en": "On",
+    "ar": "يعمل"
+   },
+   "off": {
+    "en": "Off",
+    "ar": "متوقف"
+   },
+   "flickerRM": {
+    "en": "Off: your device asks for reduced motion",
+    "ar": "متوقف: جهازك يطلب تقليل الحركة"
+   },
+   "years": {
+    "en": "years of experience",
+    "ar": "سنوات خبرة"
+   },
+   "erp": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "skillsHint": {
+    "en": "Click a tube to switch it on. Lit tubes show their summary.",
+    "ar": "اضغط على أنبوب لتشغيله. تظهر خلاصة كل أنبوب مضيء."
+   },
+   "skillsEmpty": {
+    "en": "Every tube is off. Switch one on.",
+    "ar": "كل الأنابيب مطفأة. شغّل أحدها."
+   },
+   "allOn": {
+    "en": "Switch all on",
+    "ar": "شغّل الكل"
+   },
+   "allOff": {
+    "en": "Switch all off",
+    "ar": "أطفئ الكل"
+   },
+   "openDetail": {
+    "en": "Open details",
+    "ar": "افتح التفاصيل"
+   },
+   "role2": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "sector": {
+    "en": "Sector",
+    "ar": "القطاع"
+   },
+   "stack": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "courses": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "languages": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "includes": {
+    "en": "Includes",
+    "ar": "يشمل"
+   },
+   "guide": {
+    "en": "Download the price guide (PDF)",
+    "ar": "تنزيل دليل الأسعار (PDF)"
+   },
+   "estTitle": {
+    "en": "Quick estimate",
+    "ar": "تقدير سريع"
+   },
+   "estTotal": {
+    "en": "Estimated total",
+    "ar": "الإجمالي التقديري"
+   },
+   "estSend": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "estWa": {
+    "en": "Send on WhatsApp",
+    "ar": "أرسل عبر واتساب"
+   },
+   "estMail": {
+    "en": "Send by email",
+    "ar": "أرسل بالبريد"
+   },
+   "estReset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "estPickOne": {
+    "en": "Pick one",
+    "ar": "اختر واحداً"
+   },
+   "estNone": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "estNeeds": {
+    "en": "Needs",
+    "ar": "يتطلب"
+   },
+   "estSubtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "estVat": {
+    "en": "VAT",
+    "ar": "ضريبة القيمة المضافة"
+   },
+   "estDiscount": {
+    "en": "Discount",
+    "ar": "خصم"
+   },
+   "estSubject": {
+    "en": "Project estimate request",
+    "ar": "طلب تقدير مشروع"
+   },
+   "less": {
+    "en": "Decrease",
+    "ar": "تقليل"
+   },
+   "more": {
+    "en": "Increase",
+    "ar": "زيادة"
+   },
+   "openWord": {
+    "en": "Open",
+    "ar": "مفتوح"
+   },
+   "helloWord": {
+    "en": "Hello",
+    "ar": "أهلاً"
+   },
+   "sendMsg": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "whatsapp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "email": {
+    "en": "Email",
+    "ar": "البريد"
+   },
+   "github": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "linkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--wall",
+    "label": {
+     "en": "Wall",
+     "ar": "الجدار"
+    },
+    "default": "#0A0C14"
+   },
+   {
+    "var": "--blue",
+    "label": {
+     "en": "Neon glow",
+     "ar": "توهج النيون"
+    },
+    "default": "#4D86FF"
+   },
+   {
+    "var": "--core",
+    "label": {
+     "en": "Tube core",
+     "ar": "قلب الأنبوب"
+    },
+    "default": "#EAF1FF"
+   },
+   {
+    "var": "--warm",
+    "label": {
+     "en": "Electrode",
+     "ar": "القطب"
+    },
+    "default": "#FF6A4D"
+   },
+   {
+    "var": "--glass",
+    "label": {
+     "en": "Unlit glass",
+     "ar": "الزجاج المطفأ"
+    },
+    "default": "#56668F"
+   }
+  ]
+ },
+ "aurora": {
+  "ui": {
+   "skip": {
+    "en": "Skip to content",
+    "ar": "تخطَّ إلى المحتوى"
+   },
+   "role": {
+    "en": "Systems Engineer",
+    "ar": "مهندس أنظمة"
+   },
+   "navLabel": {
+    "en": "Sections",
+    "ar": "الأقسام"
+   },
+   "menu": {
+    "en": "Menu",
+    "ar": "القائمة"
+   },
+   "langBtn": {
+    "en": "العربية",
+    "ar": "English"
+   },
+   "skillsTitle": {
+    "en": "Where I work",
+    "ar": "مجالات عملي"
+   },
+   "skillsTabs": {
+    "en": "Fields of work",
+    "ar": "مجالات العمل"
+   },
+   "yearsLabel": {
+    "en": "years of experience",
+    "ar": "سنوات من الخبرة"
+   },
+   "appsLabel": {
+    "en": "custom ERP apps",
+    "ar": "تطبيق ERP مخصص"
+   },
+   "present": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "roleLabel": {
+    "en": "Role",
+    "ar": "الدور"
+   },
+   "stackLabel": {
+    "en": "Stack",
+    "ar": "التقنيات"
+   },
+   "close": {
+    "en": "Close",
+    "ar": "إغلاق"
+   },
+   "discuss": {
+    "en": "Discuss a similar system",
+    "ar": "ناقش نظاماً مشابهاً"
+   },
+   "discussMsg": {
+    "en": "Hello Ahmed, I would like to discuss a system similar to {code}.",
+    "ar": "مرحباً أحمد، أودّ مناقشة نظام مشابه للمشروع {code}."
+   },
+   "coursesTitle": {
+    "en": "Courses and certificates",
+    "ar": "الدورات والشهادات"
+   },
+   "languagesTitle": {
+    "en": "Languages",
+    "ar": "اللغات"
+   },
+   "estTitle": {
+    "en": "Estimate a project",
+    "ar": "قدّر تكلفة مشروعك"
+   },
+   "estHint": {
+    "en": "Choose what you need. The range updates as you go.",
+    "ar": "اختر ما تحتاجه، ويتحدّث النطاق أثناء اختيارك."
+   },
+   "estTotal": {
+    "en": "Estimated range",
+    "ar": "النطاق التقديري"
+   },
+   "estChoose": {
+    "en": "Choose one",
+    "ar": "اختر واحداً"
+   },
+   "estNone": {
+    "en": "None",
+    "ar": "بدون"
+   },
+   "estOff": {
+    "en": "Off",
+    "ar": "متوقف"
+   },
+   "estNeeds": {
+    "en": "needs another option to be selected first.",
+    "ar": "يتطلب اختيار بند آخر أولاً."
+   },
+   "estSend": {
+    "en": "Send this estimate",
+    "ar": "أرسل هذا التقدير"
+   },
+   "estWa": {
+    "en": "Send on WhatsApp",
+    "ar": "إرسال عبر واتساب"
+   },
+   "estMail": {
+    "en": "Send by email",
+    "ar": "إرسال بالبريد"
+   },
+   "estReset": {
+    "en": "Reset",
+    "ar": "إعادة ضبط"
+   },
+   "estSubtotal": {
+    "en": "Subtotal",
+    "ar": "المجموع الفرعي"
+   },
+   "estDiscount": {
+    "en": "Discount",
+    "ar": "خصم"
+   },
+   "estVat": {
+    "en": "VAT",
+    "ar": "ضريبة القيمة المضافة"
+   },
+   "estSubject": {
+    "en": "Project estimate request",
+    "ar": "طلب تقدير مشروع"
+   },
+   "guide": {
+    "en": "Download the price guide (PDF)",
+    "ar": "تنزيل دليل الأسعار (PDF)"
+   },
+   "sendMessage": {
+    "en": "Send a message",
+    "ar": "أرسل رسالة"
+   },
+   "whatsapp": {
+    "en": "WhatsApp",
+    "ar": "واتساب"
+   },
+   "email": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+   },
+   "phone": {
+    "en": "Phone",
+    "ar": "الهاتف"
+   },
+   "github": {
+    "en": "GitHub",
+    "ar": "GitHub"
+   },
+   "linkedin": {
+    "en": "LinkedIn",
+    "ar": "LinkedIn"
+   },
+   "top": {
+    "en": "Back to top",
+    "ar": "العودة للأعلى"
+   },
+   "location": {
+    "en": "Sana'a, Yemen",
+    "ar": "صنعاء، اليمن"
+   }
+  },
+  "tokens": [
+   {
+    "var": "--ink",
+    "label": {
+     "en": "Ink",
+     "ar": "لون الحبر"
+    },
+    "default": "#2B3446"
+   },
+   {
+    "var": "--bg",
+    "label": {
+     "en": "Ground",
+     "ar": "لون الخلفية"
+    },
+    "default": "#F6F7FB"
+   },
+   {
+    "var": "--mint",
+    "label": {
+     "en": "Iridescent mint",
+     "ar": "النعناعي المتقزح"
+    },
+    "default": "#BDEBDD"
+   },
+   {
+    "var": "--rose",
+    "label": {
+     "en": "Iridescent rose",
+     "ar": "الوردي المتقزح"
+    },
+    "default": "#F6C9DC"
+   },
+   {
+    "var": "--violet",
+    "label": {
+     "en": "Iridescent violet",
+     "ar": "البنفسجي المتقزح"
+    },
+    "default": "#CDBEF7"
+   }
+  ]
+ }
+}

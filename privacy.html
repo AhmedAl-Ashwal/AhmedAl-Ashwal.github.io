@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy | Ahmed Alashwal</title>
+  <meta name="description" content="What ahmed-alashwal.vercel.app remembers and counts: four first-party cookies, no raw IP addresses, no third parties, 180 days retention. English and Arabic.">
+  <meta name="theme-color" content="#0B1628">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://ahmed-alashwal.vercel.app/privacy.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <style>
+    :root { --ink: #0B1628; --panel: #111E36; --line: rgba(230, 238, 255, .16); --text: #E6EEFF; --mute: #B7C1D6; --link: #A9C2FF; --cobalt: #2F5FD0; --ring: #8FB0FF; }
+    * { box-sizing: border-box; }
+    html { background: var(--ink); color: var(--text); -webkit-text-size-adjust: 100%; }
+    body { margin: 0; font: 17px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans Arabic", Tahoma, "Geeza Pro", Arial, sans-serif; }
+    html[dir="rtl"] body { font-family: "Segoe UI", "Noto Sans Arabic", Tahoma, "Geeza Pro", system-ui, Arial, sans-serif; }
+    html[dir="rtl"] * { letter-spacing: 0 !important; }
+    a { color: var(--link); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; border-radius: 6px; }
+    .skip { position: absolute; inset-inline-start: 12px; top: -80px; z-index: 5; padding: 12px 16px; background: #fff; color: var(--ink); border-radius: 8px; font-weight: 700; }
+    .skip:focus { top: 12px; }
+    .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 760px; margin: 0 auto; padding: 14px 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--text); text-decoration: none; font-weight: 700; }
+    .brand svg { flex: none; }
+    .tools { display: flex; align-items: center; gap: 8px; }
+    .back { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 4px; }
+    .arr { display: inline-block; margin-inline-end: 6px; }
+    html[dir="rtl"] .arr { transform: scaleX(-1); }
+    .lang { min-height: 44px; min-width: 44px; padding-inline: 18px; border: 0; border-radius: 999px; background: var(--cobalt); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+    main { max-width: 760px; margin: 0 auto; padding: 8px 20px 72px; }
+    .doc[hidden] { display: none; }
+    h1 { margin: 24px 0 8px; font-size: clamp(30px, 6vw, 40px); line-height: 1.15; }
+    h2 { margin: 40px 0 8px; padding-inline-start: 14px; border-inline-start: 4px solid var(--cobalt); font-size: 21px; line-height: 1.3; }
+    p, li, dd { max-width: 68ch; }
+    p { margin: 0 0 14px; }
+    .lead { color: var(--mute); font-size: 18px; }
+    ul { margin: 0 0 14px; padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    code { padding: 2px 6px; border-radius: 6px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); font: 600 .92em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; direction: ltr; unicode-bidi: isolate; }
+    dl.ck { margin: 12px 0 14px; display: grid; gap: 12px; }
+    dl.ck > div { padding: 14px 16px; border-radius: 14px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); }
+    dl.ck dt { margin: 0 0 6px; }
+    dl.ck dd { margin: 0; }
+    dl.ck dd p { margin: 0 0 6px; }
+    .meta { color: var(--mute); font-size: 15px; }
+    .note { padding: 14px 16px; border-radius: 14px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+    @media (forced-colors: active) { .lang { border: 1px solid ButtonText; } dl.ck > div, .note { border: 1px solid CanvasText; } }
+  </style>
+  <noscript><style>.doc[hidden] { display: block; }</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="brand" href="/" aria-label="Ahmed Alashwal">
+      <svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg>
+    </a>
+    <div class="tools">
+      <a class="back" id="back" href="/"><span class="arr" aria-hidden="true">&larr;</span><span id="backText">Back to the site</span></a>
+      <button class="lang" id="lang" type="button" lang="ar">العربية</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="doc" data-l="en" lang="en" dir="ltr">
+      <h1>Privacy</h1>
+      <p class="lead">This page explains in plain words what this website remembers about you and what it counts. Last updated: October 2026.</p>
+
+      <h2>Who runs this site</h2>
+      <p>Ahmed Alashwal, Sana'a, Yemen. For any question about your data, write to <a href="mailto:aalashwal.sa@gmail.com">aalashwal.sa@gmail.com</a>.</p>
+
+      <h2>Cookies and browser storage</h2>
+      <p>Every cookie below belongs to this site only (first party). There are no advertising cookies and no cookies from other companies. They use <code>Path=/</code> and <code>SameSite=Lax</code>.</p>
+      <dl class="ck">
+        <div>
+          <dt><code>aa_theme</code></dt>
+          <dd><p>Remembers the design (theme) you picked, so the site opens the same way next time.</p><p class="meta">Lifetime: 1 year. Functional, always allowed. A copy is kept in localStorage.</p></dd>
+        </div>
+        <div>
+          <dt><code>aa_lang</code></dt>
+          <dd><p>Remembers your language, English or Arabic.</p><p class="meta">Lifetime: 1 year. Functional, always allowed. A copy is kept in localStorage.</p></dd>
+        </div>
+        <div>
+          <dt><code>aa_consent</code></dt>
+          <dd><p>Remembers your answer to the privacy notice: <code>1</code> means accepted or acknowledged, <code>0</code> means declined.</p><p class="meta">Lifetime: 1 year. Written only after you choose. A copy is kept in localStorage.</p></dd>
+        </div>
+        <div>
+          <dt><code>aa_vid</code></dt>
+          <dd><p>A random visitor id (128 bits, 32 hexadecimal characters) that is not linked to your name. It lets the site count unique and returning visitors.</p><p class="meta">Lifetime: 1 year. Analytics only: it is created only while visit counting is allowed and it is deleted when you decline.</p></dd>
+        </div>
+      </dl>
+      <p><code>aa_sid</code> is not a cookie. It is a key in your tab's sessionStorage: a random id for the current browser tab that groups the pages of one visit. It disappears when you close the tab.</p>
+
+      <h2>What a visit records</h2>
+      <p>Only while visit counting is on, a visit records:</p>
+      <ul>
+        <li>the time of the visit;</li>
+        <li>a visit id (<code>aa_sid</code>) and your visitor id (<code>aa_vid</code>);</li>
+        <li>a coarse location from the hosting provider: country, region and city;</li>
+        <li>device class (phone, tablet or desktop), browser and operating system;</li>
+        <li>your browser language;</li>
+        <li>the theme (design) you used;</li>
+        <li>the site you came from (host name only) and campaign tags (<code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>) when the link has them;</li>
+        <li>your screen size;</li>
+        <li>the page you landed on;</li>
+        <li>the sections of the page you reached;</li>
+        <li>how long you stayed on the page;</li>
+        <li>clicks on key buttons (WhatsApp, email, the estimator), opened projects, theme changes, language changes and messages sent. Only the event is recorded, never the text you typed.</li>
+      </ul>
+
+      <h2>What is never stored</h2>
+      <ul>
+        <li>Your raw IP address. Only a salted hash of it is kept (SHA-256 with a secret salt, shortened to 16 characters). It is used to limit abuse, such as too many requests, and to avoid counting the same visit twice. It cannot be turned back into your address.</li>
+        <li>No fingerprinting, no advertising, no third-party analytics or trackers, and your data is never sold or shared. The site runs on Vercel and its data is stored in Upstash Redis; both process the data only to run the service.</li>
+      </ul>
+
+      <h2>Messages you send</h2>
+      <p>If you use the contact form, the site stores your name (optional), how to reach you, your message, and the theme and language you were using. It is kept only to answer you, and deleted when you ask. If sending fails, you can use email or WhatsApp instead.</p>
+
+      <h2>How long data is kept</h2>
+      <p>Visit records are kept for 180 days by default, then deleted automatically. The site owner may change this period.</p>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>Press Decline in the privacy notice. You can reopen it from "Privacy" in the themes menu or in the command palette. Declining deletes <code>aa_vid</code> and stops every analytics request.</li>
+        <li>The Do Not Track signal of your browser counts as a decline: nothing is recorded and no visitor id is created.</li>
+        <li>You can delete cookies in your browser at any time.</li>
+        <li>To have your data erased, email the address below. If you can, include the value of <code>aa_vid</code> from your browser and roughly when you visited, and every record linked to it will be deleted.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p class="note"><a href="mailto:aalashwal.sa@gmail.com">aalashwal.sa@gmail.com</a></p>
+    </div>
+
+    <div class="doc" data-l="ar" lang="ar" dir="rtl" hidden>
+      <h1>الخصوصية</h1>
+      <p class="lead">توضح هذه الصفحة بكلمات بسيطة ما الذي يتذكره هذا الموقع عنك وما الذي يحصيه. آخر تحديث: أكتوبر 2026.</p>
+
+      <h2>من يدير هذا الموقع</h2>
+      <p>أحمد الأشول، صنعاء، اليمن. لأي سؤال عن بياناتك راسلني على <a href="mailto:aalashwal.sa@gmail.com">aalashwal.sa@gmail.com</a>.</p>
+
+      <h2>ملفات تعريف الارتباط والتخزين في المتصفح</h2>
+      <p>كل ملف مذكور أدناه يخص هذا الموقع وحده (طرف أول). لا توجد ملفات إعلانية ولا ملفات من شركات أخرى. وهي تُحفظ بالمسار <code>Path=/</code> والخاصية <code>SameSite=Lax</code>.</p>
+      <dl class="ck">
+        <div>
+          <dt><code>aa_theme</code></dt>
+          <dd><p>تتذكر التصميم الذي اخترته ليفتح الموقع بالطريقة نفسها في المرة القادمة.</p><p class="meta">المدة: سنة واحدة. وظيفية ومسموحة دائماً، ولها نسخة في التخزين المحلي (localStorage).</p></dd>
+        </div>
+        <div>
+          <dt><code>aa_lang</code></dt>
+          <dd><p>تتذكر لغتك: الإنجليزية أو العربية.</p><p class="meta">المدة: سنة واحدة. وظيفية ومسموحة دائماً، ولها نسخة في التخزين المحلي (localStorage).</p></dd>
+        </div>
+        <div>
+          <dt><code>aa_consent</code></dt>
+          <dd><p>تتذكر إجابتك على إشعار الخصوصية: القيمة <code>1</code> تعني الموافقة أو الاطلاع، والقيمة <code>0</code> تعني الرفض.</p><p class="meta">المدة: سنة واحدة. لا تُكتب إلا بعد اختيارك، ولها نسخة في التخزين المحلي (localStorage).</p></dd>
+        </div>
+        <div>
+          <dt><code>aa_vid</code></dt>
+          <dd><p>معرّف زائر عشوائي (128 بتاً، أي 32 خانة سداسية عشرية) غير مرتبط باسمك. يسمح للموقع بعدّ الزوار الفريدين والعائدين.</p><p class="meta">المدة: سنة واحدة. للتحليلات فقط: يُنشأ فقط عندما يكون احتساب الزيارات مسموحاً، ويُحذف عند الرفض.</p></dd>
+        </div>
+      </dl>
+      <p><code>aa_sid</code> ليس ملف تعريف ارتباط، بل مفتاح في sessionStorage الخاص بتبويبك: معرّف عشوائي لتبويب المتصفح الحالي يجمع صفحات الزيارة الواحدة، ويزول عند إغلاق التبويب.</p>
+
+      <h2>ما الذي تسجله الزيارة</h2>
+      <p>لا تُسجَّل البيانات التالية إلا عندما يكون احتساب الزيارات مفعّلاً:</p>
+      <ul>
+        <li>وقت الزيارة؛</li>
+        <li>رقم الزيارة (<code>aa_sid</code>) ومعرّف الزائر (<code>aa_vid</code>)؛</li>
+        <li>الموقع التقريبي من مزوّد الاستضافة: الدولة والمنطقة والمدينة؛</li>
+        <li>نوع الجهاز (هاتف أو لوحي أو حاسوب) والمتصفح ونظام التشغيل؛</li>
+        <li>لغة المتصفح؛</li>
+        <li>التصميم (الثيم) الذي استخدمته؛</li>
+        <li>الموقع الذي جئت منه (اسم النطاق فقط) ووسوم الحملات (<code>utm_source</code> و<code>utm_medium</code> و<code>utm_campaign</code>) إن وُجدت في الرابط؛</li>
+        <li>حجم شاشتك؛</li>
+        <li>الصفحة التي وصلت إليها أولاً؛</li>
+        <li>الأقسام التي وصلت إليها في الصفحة؛</li>
+        <li>مدة بقائك في الصفحة؛</li>
+        <li>النقر على الأزرار الرئيسية (واتساب، البريد، حاسبة التقدير)، وفتح المشاريع، وتغيير التصميم أو اللغة، وإرسال رسالة. يُسجَّل الحدث فقط، ولا يُسجَّل النص الذي كتبته أبداً.</li>
+      </ul>
+
+      <h2>ما الذي لا يُخزَّن أبداً</h2>
+      <ul>
+        <li>عنوان IP الخام. يُحفظ فقط ناتج تجزئة مملّحة منه (SHA-256 بملح سري، مختصر إلى 16 خانة). يُستخدم للحد من إساءة الاستخدام، مثل كثرة الطلبات، ولتفادي عدّ الزيارة نفسها مرتين، ولا يمكن تحويله إلى عنوانك.</li>
+        <li>لا بصمة للمتصفح، ولا إعلانات، ولا أدوات تحليل أو تتبع من أطراف ثالثة، ولا تُباع بياناتك ولا تُشارك. يعمل الموقع على Vercel وتُحفظ بياناته في Upstash Redis، وكلاهما يعالج البيانات لتشغيل الخدمة فقط.</li>
+      </ul>
+
+      <h2>الرسائل التي ترسلها</h2>
+      <p>إذا استخدمت نموذج التواصل، يحفظ الموقع اسمك (اختياري) ووسيلة التواصل معك ونص رسالتك والتصميم واللغة اللذين كنت تستخدمهما. تُحفظ فقط للرد عليك، وتُحذف عند طلبك. وإن تعذر الإرسال يمكنك استخدام البريد أو واتساب.</p>
+
+      <h2>مدة الاحتفاظ بالبيانات</h2>
+      <p>تُحفظ سجلات الزيارات 180 يوماً افتراضياً، ثم تُحذف تلقائياً. وقد يغيّر صاحب الموقع هذه المدة.</p>
+
+      <h2>خياراتك</h2>
+      <ul>
+        <li>اضغط «رفض» في إشعار الخصوصية. ويمكنك فتحه من جديد عبر «الخصوصية» في قائمة التصاميم أو في لوحة الأوامر. الرفض يحذف <code>aa_vid</code> ويوقف كل طلبات التحليلات.</li>
+        <li>إشارة «عدم التتبع» (Do Not Track) في متصفحك تُعامل كرفض: لا يُسجَّل شيء ولا يُنشأ معرّف زائر.</li>
+        <li>يمكنك حذف ملفات تعريف الارتباط من متصفحك في أي وقت.</li>
+        <li>لطلب حذف بياناتك راسلني على البريد أدناه. وإن أمكن أرفق قيمة <code>aa_vid</code> من متصفحك ووقت زيارتك التقريبي، وسأحذف كل السجلات المرتبطة بها.</li>
+      </ul>
+
+      <h2>التواصل</h2>
+      <p class="note"><a href="mailto:aalashwal.sa@gmail.com">aalashwal.sa@gmail.com</a></p>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    'use strict';
+    var de = document.documentElement;
+    var TITLES = { en: 'Privacy | Ahmed Alashwal', ar: 'الخصوصية | أحمد الأشول' };
+    var BACK = { en: 'Back to the site', ar: 'العودة إلى الموقع' };
+    var SKIP = { en: 'Skip to content', ar: 'تخطَّ إلى المحتوى' };
+    function norm(v) {
+      v = String(v == null ? '' : v).toLowerCase();
+      return /^ar([-_]|$)/.test(v) ? 'ar' : /^en([-_]|$)/.test(v) ? 'en' : null;
+    }
+    function fromQuery() {
+      var m = /[?&]lang=([^&#]*)/.exec(location.search);
+      return m ? norm(m[1]) : null;
+    }
+    function fromCookie() {
+      var m = /(?:^|;\s*)aa_lang=([^;]*)/.exec(document.cookie);
+      return m ? norm(m[1]) : null;
+    }
+    function fromStorage() {
+      try { return norm(localStorage.getItem('aa_lang')); } catch (e) { return null; }
+    }
+    var lang = fromQuery() || fromCookie() || fromStorage() || 'en';
+    function apply() {
+      var other = lang === 'ar' ? 'en' : 'ar';
+      de.lang = lang;
+      de.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.title = TITLES[lang];
+      var docs = document.querySelectorAll('.doc');
+      for (var i = 0; i < docs.length; i++) docs[i].hidden = docs[i].getAttribute('data-l') !== lang;
+      var btn = document.getElementById('lang');
+      btn.textContent = other === 'ar' ? 'العربية' : 'English';
+      btn.setAttribute('lang', other);
+      document.getElementById('backText').textContent = BACK[lang];
+      document.querySelector('.skip').textContent = SKIP[lang];
+    }
+    function remember() {
+      var c = 'aa_lang=' + lang + '; Path=/; SameSite=Lax; Max-Age=31536000';
+      if (location.protocol === 'https:') c += '; Secure';
+      try { document.cookie = c; } catch (e) { /* cookies blocked */ }
+      try { localStorage.setItem('aa_lang', lang); } catch (e) { /* storage blocked */ }
+    }
+    document.getElementById('lang').addEventListener('click', function () {
+      lang = lang === 'ar' ? 'en' : 'ar';
+      remember();
+      apply();
+      try { history.replaceState(null, '', '?lang=' + lang); } catch (e) { /* ignore */ }
+    });
+    apply();
+  })();
+  </script>
+</body>
+</html>

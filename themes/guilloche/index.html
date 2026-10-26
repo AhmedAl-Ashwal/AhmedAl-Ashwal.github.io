@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Alashwal | Security Print</title>
+<meta name="theme-color" content="#060B18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Onest:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/themes/guilloche/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main" data-ui="skip">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="foilg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" style="stop-color:var(--cobalt)"/><stop offset=".45" style="stop-color:var(--blue)"/><stop offset=".7" style="stop-color:var(--ice)"/><stop offset="1" style="stop-color:var(--blue)"/>
+    </linearGradient>
+    <linearGradient id="bandg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" style="stop-color:var(--cobalt)"/><stop offset=".25" style="stop-color:var(--blue)"/><stop offset=".5" style="stop-color:var(--ice)"/><stop offset=".75" style="stop-color:var(--blue)"/><stop offset="1" style="stop-color:var(--cobalt)"/>
+    </linearGradient>
+    <g id="braid"></g>
+  </defs>
+</svg>
+
+<div class="lamp-ring" id="lampRing" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" data-aria-site="profile.name">
+    <span class="mark"><svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg></span>
+    <span class="brand-t"><b data-site="profile.name">Ahmed Alashwal</b><small class="role" dir="ltr" data-ui="brand.role">Systems Engineer / مهندس أنظمة</small></span>
+  </a>
+  <nav class="nav" id="nav" data-aria-ui="nav.aria" aria-label="Sections"></nav>
+  <div class="tools">
+    <button class="tool" id="uvBtn" type="button" aria-pressed="true" data-aria-ui="uv.label">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></svg>
+      <span class="latin">UV</span>
+    </button>
+    <button class="tool" id="langBtn" type="button"><span id="langTxt" data-ui="lang.toggle">العربية</span></button>
+    <button class="tool menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-aria-ui="menu.label">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="top" class="hero" aria-labelledby="heroTitle">
+  <canvas id="heroCv" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="doc hero-doc rise" style="--i:0">
+      <span class="foil" aria-hidden="true"></span>
+      <div class="micro" aria-hidden="true"></div>
+      <div class="doc-body">
+        <div class="serial-row">
+          <span class="serial latin" data-ui="serial"></span>
+          <span class="latin" dir="ltr" data-ui="brand.role"></span>
+        </div>
+        <h1 class="h-hero" id="heroTitle" data-site="hero.title">Systems that institutions run on.</h1>
+        <p class="lede" data-site="hero.lede"></p>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="ctaEst" href="#services"><span data-site="hero.ctaEstimate"></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" id="ctaProj" href="#projects" data-site="hero.ctaProjects"></a>
+        </div>
+        <p class="avail"><span class="dot" aria-hidden="true"></span><span data-site="status.available"></span></p>
+      </div>
+      <div class="micro b" aria-hidden="true"></div>
+    </div>
+    <p class="lamp-hint rise" style="--i:3" id="lampHint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="2 3"/></svg>
+      <span data-ui="lamp.hint"></span>
+    </p>
+  </div>
+</section>
+
+<div class="band" data-for="about" aria-hidden="true"></div>
+<section id="about" class="sec" aria-labelledby="aboutH">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="eyebrow latin"></span><h2 id="aboutH" data-site="nav.about"></h2></header>
+    <div class="about-grid">
+      <article class="doc about-text rv" style="--i:1">
+        <span class="foil" aria-hidden="true"></span><div class="micro" aria-hidden="true"></div>
+        <div class="doc-body"><p data-site="about.p1"></p><p data-site="about.p2"></p></div>
+      </article>
+      <div class="facts" id="facts">
+        <div class="doc fact rv" style="--i:2" data-fact="years">
+          <span class="foil" aria-hidden="true"></span>
+          <div class="doc-body"><b class="fact-n latin" id="factYears"></b><span class="fact-l" data-ui="fact.years"></span></div>
+        </div>
+        <div class="doc fact rv" style="--i:3" data-fact="apps">
+          <span class="foil" aria-hidden="true"></span>
+          <div class="doc-body"><b class="fact-n latin" id="factApps"></b><span class="fact-l" data-ui="fact.apps"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" data-for="skills" aria-hidden="true"></div>
+<section id="skills" class="sec" aria-labelledby="skillsH">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="eyebrow latin"></span><h2 id="skillsH" data-site="nav.skills"></h2></header>
+    <div class="skills-grid">
+      <div class="tabs rv" id="tabs" role="tablist" data-aria-ui="skills.aria" aria-orientation="vertical"></div>
+      <div class="doc specimen rv" style="--i:2" id="specimen" role="tabpanel">
+        <span class="foil" aria-hidden="true"></span><div class="micro" aria-hidden="true"></div>
+        <div class="doc-body">
+          <div class="spec-body"><div class="spec-idx latin" id="specIdx"></div><h3 id="specTitle"></h3><p id="specText"></p><ul class="stack" id="specSkills"></ul></div>
+          <div class="spec-art" id="specArt" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" data-for="projects" aria-hidden="true"></div>
+<section id="projects" class="sec" aria-labelledby="projH">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="eyebrow latin"></span><h2 id="projH" data-site="titles.projects"></h2></header>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<div class="band" data-for="log" aria-hidden="true"></div>
+<section id="log" class="sec" aria-labelledby="logH">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="eyebrow latin"></span><h2 id="logH" data-site="titles.log"></h2></header>
+    <ol class="log" id="logList"></ol>
+    <div class="log-extra" id="logExtra"></div>
+  </div>
+</section>
+
+<div class="band" data-for="services" aria-hidden="true"></div>
+<section id="services" class="sec" aria-labelledby="svcH">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="eyebrow latin"></span><h2 id="svcH" data-site="titles.services"></h2></header>
+    <div class="svc-grid" id="svcGrid"></div>
+    <div class="svc-meta" id="svcMeta"></div>
+    <div class="est" id="est"></div>
+  </div>
+</section>
+
+<div class="band" data-for="contact" aria-hidden="true"></div>
+<section id="contact" class="sec" aria-labelledby="contactH">
+  <div class="wrap">
+    <div class="doc contact-doc rv">
+      <span class="foil" aria-hidden="true"></span><div class="micro" aria-hidden="true"></div>
+      <div class="doc-body">
+        <div>
+          <span class="eyebrow latin"></span>
+          <h2 class="contact-title" id="contactH" data-site="contact.title" style="margin-top:12px"></h2>
+          <p class="lede" data-site="contact.lede"></p>
+          <p class="avail"><span class="dot" aria-hidden="true"></span><span data-site="status.available"></span></p>
+          <div class="cta-row"><button class="btn btn-ghost" id="msgBtn" type="button"><span id="msgTxt"></span></button></div>
+        </div>
+        <div class="links" id="links"></div>
+      </div>
+      <div class="micro b" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlgName">
+  <div class="doc dlg-doc">
+    <span class="foil" aria-hidden="true"></span>
+    <button class="dlg-x" id="dlgX" type="button" data-aria-ui="proj.close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="micro" aria-hidden="true"></div>
+    <div class="doc-body" id="dlgBody"></div>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <div class="micro-line" id="footMicro" aria-hidden="true"></div>
+  <span class="latin" data-ui="serial"></span> - <span data-site="profile.name"></span>
+</footer>
+
+<script src="/shared/themes.js"></script>
+<script src="/shared/content.js"></script>
+<script src="/shared/stress-content.js"></script>
+<script src="/shared/estimator.js"></script>
+<script src="/themes/guilloche/ui.js"></script>
+<script src="/shared/shell.js" data-id="guilloche"></script>
+<script src="/themes/guilloche/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+<title>Ahmed Alashwal | Cobalt Cinema</title>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05070D">
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500&family=Readex+Pro:wght@160..700&display=swap">
+<link rel="stylesheet" href="/themes/cinematic/style.css">
+</head>
+<body>
+<div id="sentinel" aria-hidden="true"></div>
+<a class="skip" id="skip" href="#main"></a>
+
+<header class="bar" id="bar">
+  <a class="brand" href="#top">
+    <span class="mark"><svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg></span>
+    <span class="brand-t"><strong id="b-name"></strong><small><bdi lang="en">Systems Engineer</bdi> / <bdi lang="ar">مهندس أنظمة</bdi></small></span>
+  </a>
+  <nav class="nav" id="nav"></nav>
+  <div class="bar-end">
+    <button type="button" class="pill" id="lang"></button>
+    <button type="button" class="menu-btn" id="menu" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span><span class="sr" id="menu-l"></span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section id="top" class="hero" aria-labelledby="h1">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-fb"><svg class="hero-key" viewBox="0 0 48 48"><path d="M8 43 24 5l16 38" fill="none" stroke-width="1.1" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10"/></svg></div>
+      <canvas id="gl"></canvas>
+      <div class="hero-shade"></div>
+    </div>
+    <div class="hero-in">
+      <p class="status rise" style="--d:0"><span class="pulse"></span><span id="h-status"></span></p>
+      <h1 id="h1" class="hero-title"></h1>
+      <div class="hero-row">
+        <p class="lede rise" style="--d:5" id="h-lede"></p>
+        <div class="cta rise" style="--d:6">
+          <a class="btn btn-p" id="cta-est" href="#services"><span></span><svg class="arr" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-g" id="cta-proj" href="#projects"><span></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="sec about" aria-labelledby="about-h">
+    <div class="wrap">
+      <header class="sec-h"><span class="ey-n mono">01</span><h2 class="eyebrow" id="about-h"></h2></header>
+      <p class="about-lead" id="about-p1"></p>
+      <div class="about-low">
+        <p class="about-p2" id="about-p2"></p>
+        <ul class="facts" id="facts"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <header class="sec-h"><span class="ey-n mono">02</span><h2 class="eyebrow" id="skills-h"></h2></header>
+      <div class="sk-grid">
+        <div class="stage" id="stage">
+          <canvas id="sk-cv" aria-hidden="true"></canvas>
+          <div class="nodes" id="sk-nodes" role="group"></div>
+        </div>
+        <aside class="sk-panel" aria-live="polite">
+          <p class="mono sk-n" id="sk-n"></p>
+          <h3 class="sk-t" id="sk-t"></h3>
+          <p class="sk-s" id="sk-s"></p>
+          <p class="sk-cl" id="sk-cl"></p>
+          <ul class="sk-chips" id="sk-chips"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="sec projects" aria-labelledby="projects-h">
+    <div class="pin" id="pin">
+      <div class="wrap">
+        <header class="sec-h sec-h-row">
+          <span class="ey-n mono">03</span><h2 class="eyebrow" id="projects-h"></h2>
+          <span class="count mono" id="count" aria-hidden="true"></span>
+        </header>
+      </div>
+      <div class="reel" id="reel"><ul class="reel-track" id="track"></ul></div>
+      <div class="reel-prog" aria-hidden="true"><i id="prog"></i></div>
+    </div>
+  </section>
+
+  <section id="log" class="sec log" aria-labelledby="log-h">
+    <div class="wrap">
+      <header class="sec-h"><span class="ey-n mono">04</span><h2 class="eyebrow" id="log-h"></h2></header>
+      <div class="tl-wrap" id="tl-wrap">
+        <svg class="tl-svg" id="tl-svg" aria-hidden="true" focusable="false"><path id="tl-bg"/><path id="tl-fg"/></svg>
+        <ol class="tl" id="tl"></ol>
+      </div>
+      <div class="cl" id="cl">
+        <section class="cl-b" id="cl-c"><h3 class="cl-h" id="cl-ch"></h3><ul class="cl-l" id="cl-cl"></ul></section>
+        <section class="cl-b" id="cl-g"><h3 class="cl-h" id="cl-gh"></h3><ul class="cl-l" id="cl-gl"></ul></section>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec services" aria-labelledby="services-h">
+    <div class="wrap">
+      <header class="sec-h"><span class="ey-n mono">05</span><h2 class="eyebrow" id="services-h"></h2></header>
+      <ul class="bento" id="bento"></ul>
+      <div class="est" id="est" role="group" aria-labelledby="est-h" hidden>
+        <div class="est-in">
+          <h3 class="est-h" id="est-h"></h3>
+          <div class="est-opts" id="est-opts"></div>
+        </div>
+        <div class="est-out" id="est-out">
+          <div class="est-sticky">
+          <p class="est-l" id="est-l"></p>
+          <p class="est-total" id="est-total"><span class="est-pre" id="est-pre"></span><span class="roll" id="roll-a" dir="ltr" aria-hidden="true"></span><span class="est-post" id="est-post"></span></p>
+          <p class="est-empty" id="est-empty"></p>
+          <p class="sr" id="est-sr" aria-live="polite"></p>
+          <ul class="est-lines" id="est-lines"></ul>
+          <p class="est-note" id="est-note"></p>
+          <div class="est-act" id="est-act">
+            <button type="button" class="btn btn-p" id="est-send"><span></span><svg class="arr" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <a class="btn btn-g" id="est-wa" target="_blank" rel="noopener"><span></span></a>
+            <a class="btn btn-g" id="est-mail"><span></span></a>
+            <button type="button" class="btn btn-t" id="est-reset"></button>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="sec contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <header class="sec-h"><span class="ey-n mono">06</span><p class="status"><span class="pulse"></span><span id="c-status"></span></p></header>
+      <h2 class="contact-title" id="contact-h"></h2>
+      <p class="contact-lede" id="c-lede"></p>
+      <div class="contact-cta"><a class="btn btn-xl btn-p" id="magnet" target="_blank" rel="noopener"><span class="mag-in"></span></a><button type="button" class="btn btn-xl btn-g" id="msg-btn"></button></div>
+      <ul class="links" id="links"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap"><span id="f-name"></span><a id="f-site" rel="noopener"></a></div></footer>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg-panel" id="dlg-panel">
+    <button type="button" class="dlg-x" id="dlg-x" autofocus><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr" id="dlg-xl"></span></button>
+    <div class="dlg-body">
+      <p class="mono dlg-code" id="dlg-code"></p>
+      <h3 class="dlg-t" id="dlg-t"></h3>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <dl class="dlg-role"><dt id="dlg-rl"></dt><dd id="dlg-r"></dd></dl>
+      <p class="dlg-sum" id="dlg-sum"></p>
+      <div class="dlg-detail" id="dlg-detail"></div>
+      <ul class="dlg-hl" id="dlg-hl"></ul>
+      <p class="dlg-sl" id="dlg-sl"></p>
+      <ul class="dlg-stack" id="dlg-stack"></ul>
+      <a class="btn btn-p" id="dlg-wa" target="_blank" rel="noopener"><span></span><svg class="arr" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</dialog>
+
+<script src="/shared/themes.js"></script>
+<script src="/shared/content.js"></script>
+<script src="/shared/stress-content.js"></script>
+<script src="/shared/estimator.js"></script>
+<script src="/themes/cinematic/ui.js"></script>
+<script src="/shared/shell.js" data-id="cinematic"></script>
+<script src="/themes/cinematic/hero.js"></script>
+<script src="/themes/cinematic/app.js"></script>
+</body>
+</html>

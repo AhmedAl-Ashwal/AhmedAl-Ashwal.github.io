@@ -1,0 +1,14 @@
+{
+  "name": "ahmed-alashwal-site",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "dev": "node scripts/dev-server.mjs",
+    "build:content": "node scripts/build-content.mjs",
+    "smoke:store": "node scripts/smoke-store.mjs"
+  }
+}

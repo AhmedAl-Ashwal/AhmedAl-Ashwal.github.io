@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Alashwal | Neon Sign</title>
+<meta name="theme-color" content="#0A0C14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Reem+Kufi:wght@500;600;700&family=Onest:wght@400;500;600&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/themes/neon/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<div class="wall-light" id="wallLight" aria-hidden="true"></div>
+<a class="skip" href="#main" data-u="skip"></a>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top">
+      <span class="logo"><svg viewBox="0 0 48 48" width="32" height="32" role="img" aria-label="Ahmed Alashwal"><path d="M8 43 24 5l16 38" fill="none" stroke="#F2F5FA" stroke-width="4.2" stroke-linejoin="miter"/><rect x="19" y="26" width="10" height="10" fill="#2F5FD0"/></svg></span>
+      <span class="brand-t"><b data-s="profile.name"></b><small id="brandRole"></small></span>
+    </a>
+    <nav class="nav" id="nav" data-u-label="navLabel"></nav>
+    <div class="hdr-act">
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-u-label="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span data-u="menu"></span></button>
+      <button class="lang-btn" id="langBtn" type="button"></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section id="top" class="hero is-active" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="sign-panel">
+        <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+        <h1 id="h1" class="hero-h">
+          <span class="sr" id="h1sr"></span>
+          <span class="hero-vis" aria-hidden="true">
+            <span class="keywrap" id="keywrap"></span>
+            <span class="hero-words" id="heroWords"></span>
+          </span>
+        </h1>
+        <button class="flick" id="flickBtn" type="button" aria-pressed="true">
+          <span class="flick-l" data-u="flicker"></span>
+          <span class="sw" aria-hidden="true"><i></i></span>
+          <span class="flick-s" id="flickState"></span>
+        </button>
+      </div>
+      <p class="lede hero-rise" data-s="hero.lede"></p>
+      <div class="cta hero-rise" id="heroCta">
+        <a class="btn btn-pri" id="ctaEst" href="#services" data-s="hero.ctaEstimate"></a>
+        <a class="btn btn-sec" id="ctaProj" href="#projects" data-s="hero.ctaProjects"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="sec" aria-labelledby="about-h">
+    <div class="wrap">
+      <header class="sec-h rv"><h2 id="about-h" class="tube" data-s="nav.about"></h2><span class="rule"></span></header>
+      <div class="about-grid">
+        <div class="about-txt rv"><p data-s="about.p1"></p><p data-s="about.p2"></p></div>
+        <div class="facts" id="facts"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec" aria-labelledby="skills-h">
+    <div class="wrap">
+      <header class="sec-h rv"><h2 id="skills-h" class="tube" data-s="nav.skills"></h2><span class="rule"></span></header>
+      <div class="board rv">
+        <div class="board-l">
+          <p class="board-hint" data-u="skillsHint"></p>
+          <div class="tubes" id="tubes"></div>
+          <div class="board-ctl">
+            <button class="mini" type="button" id="allOn" data-u="allOn"></button>
+            <button class="mini" type="button" id="allOff" data-u="allOff"></button>
+          </div>
+        </div>
+        <div class="readout" aria-live="polite">
+          <p class="readout-empty" id="roEmpty" data-u="skillsEmpty"></p>
+          <ul id="readout"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="sec" aria-labelledby="projects-h">
+    <div class="wrap">
+      <header class="sec-h rv"><h2 id="projects-h" class="tube" data-s="titles.projects"></h2><span class="rule"></span></header>
+      <div class="proj-grid" id="projGrid"></div>
+    </div>
+  </section>
+
+  <section id="log" class="sec" aria-labelledby="log-h">
+    <div class="wrap">
+      <header class="sec-h rv"><h2 id="log-h" class="tube" data-s="titles.log"></h2><span class="rule"></span></header>
+      <ol class="log" id="logList"></ol>
+      <div class="log-extra" id="logExtra">
+        <div class="lx" id="lxCourses" role="group" aria-labelledby="lxCoursesH"><h3 class="pd-h" id="lxCoursesH"></h3><ul class="pills" id="coursesList"></ul></div>
+        <div class="lx" id="lxLangs" role="group" aria-labelledby="lxLangsH"><h3 class="pd-h" id="lxLangsH"></h3><ul class="pills" id="langsList"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec" aria-labelledby="services-h">
+    <div class="wrap">
+      <header class="sec-h rv"><h2 id="services-h" class="tube" data-s="titles.services"></h2><span class="rule"></span></header>
+      <div class="price-board rv">
+        <ul class="rows" id="rows"></ul>
+      </div>
+      <div class="est lit-box rv" id="est">
+        <h3 class="est-h" id="estTitle"></h3>
+        <div class="est-grid">
+          <div class="est-ctl" id="estCtl"></div>
+          <div class="est-out" id="estOut">
+            <p class="est-lab" id="estLab"></p>
+            <div class="counter" id="counter" role="status" aria-live="polite"><span class="sr" id="counterSr"></span><span class="counter-v" id="counterVis" aria-hidden="true"></span></div>
+            <p class="est-empty" id="estEmpty"></p>
+            <ul class="est-lines" id="estLines"></ul>
+            <div class="est-act">
+              <button class="btn btn-pri" id="estSend" type="button"></button>
+              <a class="btn btn-sec" id="estWa" target="_blank" rel="noopener"></a>
+              <a class="btn btn-sec" id="estMail"></a>
+              <button class="mini" id="estReset" type="button"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="price-note" id="priceNote" hidden></p>
+      <p class="guide"><a class="btn btn-sec" id="guideLink" target="_blank" rel="noopener" hidden></a></p>
+    </div>
+  </section>
+
+  <section id="contact" class="sec" aria-labelledby="contact-h">
+    <div class="wrap">
+      <header class="sec-h rv"><h2 id="contact-h" class="tube" data-s="nav.contact"></h2><span class="rule"></span></header>
+      <div class="open-sign rv" id="openSign">
+        <i class="frame f1"></i><i class="frame f2"></i>
+        <p class="open-word tube"></p>
+        <p class="open-status" id="openStatus"><span class="dot" aria-hidden="true"></span><span data-s="status.available"></span></p>
+        <h3 class="open-title" data-s="contact.title"></h3>
+        <p class="open-lede" data-s="contact.lede"></p>
+        <div class="open-btns">
+          <a class="sign-btn lit-box" id="cWa" target="_blank" rel="noopener"><span class="sb-t tube" data-u="whatsapp"></span><span class="sb-s" dir="ltr" id="cWaSub"></span></a>
+          <a class="sign-btn lit-box" id="cMail"><span class="sb-t tube" data-u="email"></span><span class="sb-s" dir="ltr" id="cMailSub"></span></a>
+          <button class="sign-btn lit-box" id="cMsg" type="button"><span class="sb-t tube"></span></button>
+        </div>
+      </div>
+      <ul class="alt-links" id="altLinks"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in"><span id="footL"></span><a href="https://ahmed-alashwal.vercel.app/" id="footSite" dir="ltr">ahmed-alashwal.vercel.app</a></div>
+</footer>
+
+<dialog class="panel lit-box" id="dlg" aria-labelledby="dlgName">
+  <button class="x" id="dlgX" type="button" data-u-label="close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+  <div class="panel-in" id="dlgBody"></div>
+</dialog>
+
+<script src="/shared/themes.js"></script>
+<script src="/shared/content.js"></script>
+<script src="/shared/stress-content.js"></script>
+<script src="/shared/estimator.js"></script>
+<script src="/themes/neon/ui.js"></script>
+<script src="/themes/neon/est.js"></script>
+<script src="/shared/shell.js" data-id="neon"></script>
+<script src="/themes/neon/app.js"></script>
+</body>
+</html>
