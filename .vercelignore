@@ -1,0 +1,13 @@
+# Files that are never uploaded to Vercel (secrets-bearing, internal, or not needed at runtime).
+# Runtime needs: api, lib, themes, shared, admin, assets, index.html, privacy.html, package.json, vercel.json.
+.dev-data
+.claude
+.superpowers
+.env*
+docs
+tests
+scripts
+node_modules
+*.log
+DESIGN.md
+PRODUCT.md

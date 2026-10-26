@@ -2,3 +2,17 @@
 # Internal design spec, plan and execution ledger (name clients; kept local)
 docs/superpowers/
 .superpowers/
+
+# Local dev server data (memory store dump, session secret)
+.dev-data/
+
+# Vercel CLI link and local build output
+.vercel/
+
+# Dependencies and logs
+node_modules/
+*.log
+
+# Environment files (never commit secrets)
+.env
+.env.*

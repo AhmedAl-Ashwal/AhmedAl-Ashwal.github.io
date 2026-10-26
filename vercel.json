@@ -1,0 +1,48 @@
+{
+  "regions": ["fra1"],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(?!admin)(.*)",
+      "headers": {
+        "Content-Security-Policy": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(admin(?:/.*)?|api/.*)",
+      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "continue": true
+    },
+    {
+      "src": "/admin(.*)",
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"
+      },
+      "continue": true
+    },
+    { "src": "/", "dest": "/api/page.mjs" },
+    { "src": "/themes/([a-z]+)(?:/|/index\\.html)?", "dest": "/api/page.mjs?theme=$1" },
+    { "src": "/api/(login|logout|session)", "dest": "/api/auth.mjs?r=$1" },
+    { "src": "/api/admin/(content|versions|restore|messages|stats|visitors|purge|export|diagnostics)", "dest": "/api/admin.mjs?r=$1" },
+    { "handle": "filesystem" }
+  ],
+  "functions": {
+    "api/page.mjs": {
+      "includeFiles": "themes/**",
+      "maxDuration": 10
+    },
+    "api/*.mjs": {
+      "maxDuration": 10
+    }
+  }
+}
