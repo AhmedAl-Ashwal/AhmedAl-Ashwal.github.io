@@ -26,7 +26,7 @@ One engineer who builds the whole system from database to interface (ERPNext/Fra
 
 ## Operating Context
 
-Bilingual: English default, Arabic with full RTL, `?lang=ar|en`. Prices are in SAR and come from the October 2026 list. A printed price guide PDF (`assets/files/web-pricing-guide-2026.pdf`) carries a QR to the site. Command palette (Ctrl/Cmd K) already exists.
+Bilingual: English default, Arabic with full RTL, `?lang=ar|en`. Prices are in SAR and come from the October 2026 list. The printed price guide (a PDF, withdrawn from the website) carried a QR to the site. Command palette (Ctrl/Cmd K) already exists.
 
 ## Capabilities and Constraints
 
@@ -45,7 +45,7 @@ The Keystone mark (white A with a cobalt block, `assets/images/mark.svg`) must n
 
 ## Evidence on Hand
 
-Eight projects, skills, a work and education log, courses and languages in `lib/default-content.mjs`; the price guide PDF. No testimonials, client logos, photos or screenshots exist and none may be invented. The personal photo was removed on purpose.
+Eight projects, skills, a work and education log, courses and languages in `lib/default-content.mjs`. The price guide PDF was withdrawn from the site on 2026-10-27 and is no longer served or linked. No testimonials, client logos, photos or screenshots exist and none may be invented. The personal photo was removed on purpose.
 
 ## Product Principles
 

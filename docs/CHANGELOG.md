@@ -51,6 +51,7 @@ All notable changes to this project are documented here, in the style of [Keep a
 - Six themes (`ledger`, `guilloche`, `broadside`, `desktop`, `neon`, `aurora`) had no favicon link; `api/page.mjs` now adds it.
 
 ### Removed
+- The price guide PDF (`assets/files/web-pricing-guide-2026.pdf`) is withdrawn: the file is deleted from the repository, the default guide link is empty, and a published document that still names the file has the link dropped when read (`RETIRED_FILES` in `lib/content-store.mjs`).
 - The per-endpoint files `api/login.mjs`, `logout.mjs`, `session.mjs` and `api/admin/*.mjs` (the handlers moved to `lib/handlers/`; the `api/admin/` folder is gone).
 - The old system-canvas site: `assets/js/*` (hero graph, skill map, estimator form, palette, renderers), `assets/css/style.css` and `assets/css/tokens.css`. `assets/images` and `assets/files` stay.
 - Old tests of the removed modules (`calculator`, `data`, `estimator`, `i18n`, `platform`, `search`); their checks live on in `default-content`, `estimator-engine`, `shell-core` and `shell-ui` tests.

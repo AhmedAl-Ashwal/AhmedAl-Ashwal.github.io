@@ -58,7 +58,7 @@ lib/              store, auth, http, rate limit, analytics, schema, default cont
 lib/handlers/     one handler per login and admin endpoint, behind api/auth.mjs and api/admin.mjs
 scripts/          dev-server.mjs, build-content.mjs
 privacy.html      what is collected (English and Arabic)
-assets/           images/ (Keystone mark, favicon) and files/ (price guide PDF)
+assets/           images/ (Keystone mark, favicon) and files/ (empty: the price guide PDF was withdrawn)
 tests/            *.test.mjs, helpers/, fixtures/ (frozen old estimator, the parity oracle)
 docs/             ARCHITECTURE.md, CHANGELOG.md
 DESIGN.md         design tokens of the shell and admin; PRODUCT.md: product context

@@ -340,7 +340,7 @@ test('migrate adds missing new keys to an old document', () => {
   assert.equal(m.profile.name.en, 'Kept Name');
   for (const k of ['seo', 'sections', 'themes', 'privacy', 'skills', 'courses', 'languages', 'pricing', 'ui', 'themeText', 'themeTokens']) assert.ok(k in m, k);
   assert.equal(m.status.on, true);
-  assert.ok(m.profile.title.en && m.profile.guidePdf);
+  assert.ok(m.profile.title.en && typeof m.profile.guidePdf === 'string');
   assert.ok(m.projects.every((p) => p.visible === true && p.detail && p.detail.context));
   assert.ok(m.log.every((e) => e.points && typeof e.edu === 'boolean'));
   assert.equal(validateContent(m).ok, true, JSON.stringify(validateContent(m).errors));

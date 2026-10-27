@@ -159,7 +159,7 @@ test('profile and seo are complete', () => {
   bi(C.profile.title, 'profile.title');
   bi(C.seo.title, 'seo.title');
   bi(C.seo.description, 'seo.description');
-  assert.equal(C.profile.guidePdf, '/assets/files/web-pricing-guide-2026.pdf');
+  assert.equal(C.profile.guidePdf, '', 'the price guide PDF is withdrawn: no link by default');
   assert.equal(C.profile.site, 'https://ahmed-alashwal.vercel.app/');
 });
 

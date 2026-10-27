@@ -19,7 +19,7 @@ window.SITE = {
   "site": "https://ahmed-alashwal.vercel.app/",
   "years": "2+",
   "erpApps": "18",
-  "guidePdf": "/assets/files/web-pricing-guide-2026.pdf"
+  "guidePdf": ""
  },
  "hero": {
   "title": {
