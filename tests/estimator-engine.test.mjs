@@ -373,6 +373,10 @@ test('arabic format uses ar symbol and starts-from phrase', () => {
   assert.equal(formatPrice(pricing, 5000, null, 'from', 'ar', UI), 'تبدأ من 5,000 ريال');
   assert.equal(formatPrice(pricing, 2000, 2000, 'fixed', 'ar', UI), '2,000 ريال');
   assert.equal(formatPrice(pricing, 0, 0, 'ask', 'ar', UI), 'تواصل لمعرفة السعر');
+  // a fixed price of 0 is a free item; a zero range (an empty estimate) still reads 0
+  assert.equal(formatPrice(pricing, 0, 0, 'fixed', 'ar', UI), 'مجاناً');
+  assert.equal(formatPrice(pricing, 0, 0, 'fixed', 'en', UI), 'Free');
+  assert.equal(formatPrice(pricing, 0, 0, 'range', 'ar', UI), '0 ريال');
   assert.equal(formatPrice(pricing, 3000, 4000, 'range', 'en', UI), '3,000 - 4,000 SAR');
   assert.equal(formatPrice(pricing, 5000, null, 'from', 'en', UI), 'From 5,000 SAR');
   assert.ok(!formatPrice(pricing, 1, 2, 'range', 'ar', UI).includes(String.fromCharCode(0x2013)), 'no en-dash');

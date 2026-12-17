@@ -561,7 +561,7 @@
       if (r.vat) add('vat', (T(S.pricing && S.pricing.vat && S.pricing.vat.label) || u('vat')) + ' ' + r.vat.percent + '%', moneyOpen(r.vat.amount), 'pl-adj');
     }
     E.prev = cur;
-    var text = r.empty ? SHELL.price(0, 0, 'fixed') : r.label;
+    var text = r.empty ? SHELL.price(0, 0, 'range') : r.label;
     if (E.shown) setTotal(text, false); else setTotal(text.replace(/\d/g, '0'), true);
     E.live.textContent = u('total') + ': ' + text;
     var msg = est.message(), P = S.profile || {};

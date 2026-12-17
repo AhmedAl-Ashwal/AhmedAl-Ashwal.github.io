@@ -255,8 +255,8 @@ test('helpers keep a real document valid through add, duplicate, move, mode chan
 });
 
 test('warnings flag items a customer could never pick', () => {
-  const list = [svc('base', { inEstimator: false }), svc('addon', { requires: ['base'], price: { mode: 'fixed', min: 10, max: 10 } }), svc('free', { price: { mode: 'fixed', min: 0, max: 0 } })];
+  const list = [svc('base', { inEstimator: false }), svc('addon', { requires: ['base'], price: { mode: 'fixed', min: 10, max: 10 } }), svc('zero', { price: { mode: 'range', min: 0, max: 0 } }), svc('free', { price: { mode: 'fixed', min: 0, max: 0 } })];
   const codes = pricingWarnings(list).map((w) => `${w.id}:${w.code}`);
-  assert.deepEqual(codes, ['addon:neverAvailable', 'free:zeroPrice']);
+  assert.deepEqual(codes, ['addon:neverAvailable', 'zero:zeroPrice'], 'a fixed 0 is a deliberate free item');
   assert.deepEqual(pricingWarnings(defaultContent().services), []);
 });

@@ -292,7 +292,7 @@ export function moveService(services, fromId, toId) {
 /**
  * Things the schema allows but that leave a customer stuck, as codes (the view words them):
  *   neverAvailable   an estimator item needs an item that is not in the estimator or hidden, so it can never be picked
- *   zeroPrice        a priced item that costs nothing
+ *   zeroPrice        a range or "from" price of 0 (a fixed price of 0 is a deliberate free item, shown as "Free")
  *   quantityInGroup  a quantity inside a group is treated as a single choice
  * @returns {Array<{id: string, index: number, code: string, other?: string}>}
  */
@@ -306,7 +306,7 @@ export function pricingWarnings(services) {
       if (reqs.length > 0 && !reqs.some((r) => live.has(r))) out.push({ id: s.id, index, code: 'neverAvailable', other: reqs[0] });
     }
     const p = s.price || {};
-    if (p.mode !== 'ask' && s.visible && isNum(p.min) && p.min === 0 && (p.max === null || p.max === 0 || p.max === undefined)) out.push({ id: s.id, index, code: 'zeroPrice' });
+    if (p.mode !== 'ask' && p.mode !== 'fixed' && s.visible && isNum(p.min) && p.min === 0 && (p.max === null || p.max === 0 || p.max === undefined)) out.push({ id: s.id, index, code: 'zeroPrice' });
     if (s.group && s.qty) out.push({ id: s.id, index, code: 'quantityInGroup' });
   });
   return out;

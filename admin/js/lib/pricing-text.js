@@ -122,7 +122,7 @@ export const P = {
   duplicate: { en: 'Duplicate', ar: 'تكرار' },
   remove: { en: 'Delete', ar: 'حذف' },
   warnNever: { en: 'Customers can never pick this item: it needs “{other}”, which is hidden or not in the estimator.', ar: 'لا يستطيع العملاء اختيار هذا العنصر أبدًا: فهو يتطلب «{other}» وهو مخفي أو غير ظاهر في الحاسبة.' },
-  warnZero: { en: 'This item costs nothing. Check the price.', ar: 'هذا العنصر بلا تكلفة. راجع السعر.' },
+  warnZero: { en: 'This price is 0. Check it, or pick “One fixed price” with 0 to show the item as “Free”.', ar: 'هذا السعر صفر. راجعه، أو اختر «سعر ثابت واحد» بقيمة 0 ليظهر البند «مجاناً».' },
   warnQtyGroup: { en: 'A quantity inside a group is treated as a single choice.', ar: 'الكمية داخل مجموعة تُعامل كاختيار مفرد.' },
   hiddenNote: { en: 'This service is hidden: visitors do not see it.', ar: 'هذه الخدمة مخفية: لا يراها الزوار.' },
   showNow: { en: 'Show it', ar: 'أظهرها' },

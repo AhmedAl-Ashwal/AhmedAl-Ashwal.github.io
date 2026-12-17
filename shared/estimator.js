@@ -28,6 +28,7 @@
   const FALLBACK = {
     'est.from': { en: 'From', ar: 'تبدأ من' },
     'est.ask': { en: 'Contact for price', ar: 'تواصل لمعرفة السعر' },
+    'est.free': { en: 'Free', ar: 'مجاناً' },
     'est.empty': { en: 'Pick at least one item to see an estimate.', ar: 'اختر بنداً واحداً على الأقل لترى التقدير.' },
     'msg.hello': { en: 'Hello,', ar: 'مرحباً،' },
     'msg.intro': { en: 'I would like a quote for:', ar: 'أرغب في عرض سعر لما يلي:' },
@@ -86,6 +87,7 @@
     let m = MODES.indexOf(mode) >= 0 ? mode : null;
     if (m === null) m = hi === null ? 'from' : 'range';
     if (m === 'ask') return phrase(ui, 'est.ask', L);
+    if (m === 'fixed' && lo === 0) return phrase(ui, 'est.free', L); // a free item; a zero total is passed as 'range'
 
     const sym = local(cur.symbol, L) || (isStr(cur.code) ? cur.code : '');
     const fmt = (n) => digits(decimals).format(n);
@@ -231,7 +233,7 @@
     function totalText(r) {
       if (hasPriced(r.lines)) return formatPrice(pricing(), r.total.min, r.total.open ? null : r.total.max, r.total.open ? 'from' : 'range', lang, ui());
       if (r.lines.length > 0) return phrase(ui(), 'est.ask', lang);
-      return formatPrice(pricing(), 0, 0, 'fixed', lang, ui());
+      return formatPrice(pricing(), 0, 0, 'range', lang, ui()); // 'range': an empty estimate reads 0, not "Free"
     }
 
     function result() {

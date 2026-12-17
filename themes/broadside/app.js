@@ -781,7 +781,7 @@
       if (res.vat) line('ln-d', t(pr.vat && pr.vat.label) + ' ' + res.vat.percent + '%', '+ ' + amt(res.vat.amount));
       out.appendChild(ul);
     }
-    var big = res.empty ? SHELL.price(0, 0, 'fixed') : res.label;
+    var big = res.empty ? SHELL.price(0, 0, 'range') : res.label;
     var tot = el('div', 'est-total');
     var fg = el('div', 'fit-group est-fit');
     fg.appendChild(mkLine(big, numFace(big), { cap: 240, mode: 'num', noUp: true }, 0));

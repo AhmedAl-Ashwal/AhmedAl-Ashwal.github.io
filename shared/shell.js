@@ -512,6 +512,7 @@
   function fallbackPrice(min, max, mode) {
     var ar = lang === 'ar';
     if (mode === 'ask') return ar ? 'تواصل للسعر' : 'Contact for price';
+    if (mode === 'fixed' && !(+min)) return ar ? 'مجاناً' : 'Free';
     var p = site().pricing;
     var cur = isObj(p) && isObj(p.currency) ? p.currency : {};
     var sym = tr(cur.symbol) || String(cur.code || '');
