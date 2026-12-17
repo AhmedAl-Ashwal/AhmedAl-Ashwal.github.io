@@ -163,35 +163,41 @@ test('profile and seo are complete', () => {
   assert.equal(C.profile.site, 'https://ahmed-alashwal.vercel.app/');
 });
 
-// The October 2026 price list: every price point the old estimator and the price guide quote.
-test('service price points equal the October 2026 list', () => {
+// The December 2026 price list: every price point the estimator and the price list quote.
+test('service price points equal the December 2026 list', () => {
   const by = Object.fromEntries(C.services.map((s) => [s.id, s]));
-  assert.deepEqual(C.services.map((s) => s.id), ['website-basic', 'website-full', 'content', 'pages', 'features', 'dashboard-standard', 'dashboard-medium', 'dashboard-large', 'sections', 'chatbot']);
+  assert.deepEqual(C.services.map((s) => s.id), ['website-basic', 'website-full', 'website-pro', 'content', 'pages', 'features', 'dashboard-standard', 'dashboard-medium', 'dashboard-large', 'sections', 'chatbot', 'voicebot']);
   const price = (id) => by[id].price;
-  assert.deepEqual(price('website-basic'), { mode: 'range', min: 3000, max: 4000 });
-  assert.deepEqual(price('website-full'), { mode: 'range', min: 4000, max: 5000 });
-  assert.deepEqual(price('content'), { mode: 'fixed', min: 1000, max: 1000 });
-  assert.deepEqual(price('pages'), { mode: 'range', min: 100, max: 200 });
-  assert.deepEqual(price('features'), { mode: 'range', min: 200, max: 300 });
-  assert.deepEqual(price('dashboard-standard'), { mode: 'range', min: 3000, max: 4000 });
-  assert.deepEqual(price('dashboard-medium'), { mode: 'from', min: 5000, max: null });
-  assert.deepEqual(price('dashboard-large'), { mode: 'from', min: 6000, max: null });
-  assert.deepEqual(price('sections'), { mode: 'fixed', min: 250, max: 250 });
-  assert.deepEqual(price('chatbot'), { mode: 'fixed', min: 2000, max: 2000 });
-  // full website = basic website + content preparation, so the old estimator totals stay identical
-  assert.equal(price('website-full').min, price('website-basic').min + price('content').min);
-  assert.equal(price('website-full').max, price('website-basic').max + price('content').min);
+  const fixed = (n) => ({ mode: 'fixed', min: n, max: n });
+  assert.deepEqual(price('website-basic'), fixed(499));
+  assert.deepEqual(price('website-full'), fixed(999));
+  assert.deepEqual(price('website-pro'), fixed(1999));
+  assert.deepEqual(price('content'), fixed(999));
+  assert.deepEqual(price('pages'), fixed(99));
+  assert.deepEqual(price('features'), fixed(199));
+  assert.deepEqual(price('dashboard-standard'), fixed(999));
+  assert.deepEqual(price('dashboard-medium'), fixed(1999));
+  assert.deepEqual(price('dashboard-large'), fixed(2999));
+  assert.deepEqual(price('sections'), fixed(199));
+  assert.deepEqual(price('chatbot'), fixed(499));
+  assert.deepEqual(price('voicebot'), fixed(999));
+  // every default price is fixed, and each tier costs more than the one below it
+  for (const s of C.services) assert.ok(s.price.mode === 'fixed' && s.price.min === s.price.max, s.id);
+  assert.ok(price('website-basic').min < price('website-full').min && price('website-full').min < price('website-pro').min);
+  assert.ok(price('dashboard-standard').min < price('dashboard-medium').min && price('dashboard-medium').min < price('dashboard-large').min);
 });
 
 test('services: groups, quantities, requirements and visibility flags', () => {
   const by = Object.fromEntries(C.services.map((s) => [s.id, s]));
-  assert.deepEqual(['website-basic', 'website-full'].map((id) => by[id].group), ['website', 'website']);
+  assert.deepEqual(['website-basic', 'website-full', 'website-pro'].map((id) => by[id].group), ['website', 'website', 'website']);
   assert.deepEqual(['dashboard-standard', 'dashboard-medium', 'dashboard-large'].map((id) => by[id].group), ['dashboard', 'dashboard', 'dashboard']);
-  assert.equal(by['website-full'].inPriceList, false);
-  assert.equal(by['website-full'].inEstimator, true);
-  assert.equal(by.content.inEstimator, false, 'content is covered by the website-full tier in the estimator');
+  for (const s of C.services) {
+    assert.equal(s.inPriceList, true, `${s.id} is in the price list`);
+    assert.equal(s.inEstimator, true, `${s.id} is in the estimator`);
+  }
   assert.equal(by.content.qty, null);
   assert.equal(by.chatbot.qty, null);
+  assert.equal(by.voicebot.qty, null);
   for (const id of ['pages', 'features', 'sections']) assert.deepEqual(by[id].qty, { min: 0, max: 20, step: 1, default: 0 }, id);
   assert.deepEqual(by.sections.requires, ['dashboard-large']);
   assert.deepEqual(C.services.filter((s) => s.requires.length).map((s) => s.id), ['sections']);
@@ -202,22 +208,24 @@ test('services: groups, quantities, requirements and visibility flags', () => {
     assert.match(s.code, /^[A-Z]+(-[A-Z0-9]+)+$/);
     if (s.unit) bi(s.unit, `${s.id}.unit`);
   }
-  assert.deepEqual(['pages', 'features', 'sections', 'content'].map((id) => by[id].unit.en), ['per page', 'per feature', 'per extra section', 'added to the website price']);
-  assert.deepEqual(C.services.map((s) => s.code).slice(0, 4), ['PKG-WEB', 'PKG-WEB-C', 'PKG-CNT', 'ADD-PG']);
+  assert.deepEqual(['pages', 'features', 'sections', 'content'].map((id) => by[id].unit.en), ['per page', 'per page or feature', 'per page', 'added to the interface price']);
+  assert.deepEqual(C.services.map((s) => s.code).slice(0, 5), ['PKG-WEB', 'PKG-WEB-M', 'PKG-WEB-P', 'PKG-CNT', 'ADD-PG']);
   assert.deepEqual(by.chatbot.code, 'AI-01');
+  assert.deepEqual(by.voicebot.code, 'AI-02');
 });
 
-test('estimator parity inputs: the range arithmetic reproduces the old list for sample selections', () => {
+test('estimator parity inputs: the fixed-price arithmetic reproduces the price list for sample selections', () => {
   const by = Object.fromEntries(C.services.map((s) => [s.id, s]));
   const total = (picks) => picks.reduce(([lo, hi], [id, n]) => {
     const p = by[id].price;
     return [lo + n * p.min, hi === null || p.max === null ? null : hi + n * p.max];
   }, [0, 0]);
-  assert.deepEqual(total([['website-full', 1], ['pages', 2]]), [4200, 5400]);
-  assert.deepEqual(total([['website-basic', 1], ['pages', 1], ['features', 3]]), [3700, 5100]);
-  assert.deepEqual(total([['dashboard-standard', 1], ['chatbot', 1]]), [5000, 6000]);
-  assert.deepEqual(total([['dashboard-medium', 1]]), [5000, null]);
-  assert.deepEqual(total([['dashboard-large', 1], ['sections', 2]]), [6500, null]);
+  assert.deepEqual(total([['website-full', 1], ['pages', 2]]), [1197, 1197]);
+  assert.deepEqual(total([['website-basic', 1], ['pages', 1], ['features', 3]]), [1195, 1195]);
+  assert.deepEqual(total([['dashboard-standard', 1], ['chatbot', 1]]), [1498, 1498]);
+  assert.deepEqual(total([['dashboard-medium', 1]]), [1999, 1999]);
+  assert.deepEqual(total([['dashboard-large', 1], ['sections', 2]]), [3397, 3397]);
+  assert.deepEqual(total([['website-pro', 1], ['content', 1], ['voicebot', 1]]), [3997, 3997]);
 });
 
 test('the theme list in the default content matches the shared/themes.js manifest', async () => {

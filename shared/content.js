@@ -1527,19 +1527,19 @@ window.SITE = {
    "id": "website-basic",
    "code": "PKG-WEB",
    "title": {
-    "en": "Website",
-    "ar": "موقع تعريفي"
+    "en": "Standard interface",
+    "ar": "واجهة عادية"
    },
    "text": {
-    "en": "A responsive three-page site built from the content you supply.",
-    "ar": "موقع متجاوب من 3 صفحات يُبنى من محتواك الجاهز."
+    "en": "A responsive site with a clean, simple design: the home page and 5 standard side pages.",
+    "ar": "واجهة موقع متجاوبة بتصميم بسيط ونظيف، تشمل الصفحة الرئيسية و5 صفحات جانبية عادية."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "range",
-    "min": 3000,
-    "max": 4000
+    "mode": "fixed",
+    "min": 499,
+    "max": 499
    },
    "unit": null,
    "qty": null,
@@ -1551,27 +1551,53 @@ window.SITE = {
   },
   {
    "id": "website-full",
-   "code": "PKG-WEB-C",
+   "code": "PKG-WEB-M",
    "title": {
-    "en": "Website with content preparation",
-    "ar": "موقع شامل تجهيز المحتوى"
+    "en": "Medium interface",
+    "ar": "واجهة متوسطة"
    },
    "text": {
-    "en": "A responsive three-page site with the content prepared for you.",
-    "ar": "موقع متجاوب من 3 صفحات مع تجهيز المحتوى نيابةً عنك."
+    "en": "A richer design with more sections and motion: the home page and 5 standard side pages.",
+    "ar": "تصميم أغنى بأقسام وحركة أكثر، تشمل الصفحة الرئيسية و5 صفحات جانبية عادية."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "range",
-    "min": 4000,
-    "max": 5000
+    "mode": "fixed",
+    "min": 999,
+    "max": 999
    },
    "unit": null,
    "qty": null,
    "group": "website",
    "requires": [],
-   "inPriceList": false,
+   "inPriceList": true,
+   "inEstimator": true,
+   "visible": true
+  },
+  {
+   "id": "website-pro",
+   "code": "PKG-WEB-P",
+   "title": {
+    "en": "Professional interface",
+    "ar": "واجهة احترافية"
+   },
+   "text": {
+    "en": "A design built around your brand, with advanced motion and interaction: the home page and 5 standard side pages.",
+    "ar": "تصميم خاص بهوية نشاطك مع حركة وتفاعل متقدم، تشمل الصفحة الرئيسية و5 صفحات جانبية عادية."
+   },
+   "includes": [],
+   "badge": null,
+   "price": {
+    "mode": "fixed",
+    "min": 1999,
+    "max": 1999
+   },
+   "unit": null,
+   "qty": null,
+   "group": "website",
+   "requires": [],
+   "inPriceList": true,
    "inEstimator": true,
    "visible": true
   },
@@ -1583,44 +1609,44 @@ window.SITE = {
     "ar": "تجهيز المحتوى"
    },
    "text": {
-    "en": "No content ready? I prepare and write it for you.",
+    "en": "If your content is not ready, I prepare and write it for you.",
     "ar": "إن لم يكن محتواك جاهزاً، أجهّزه وأصوغه نيابةً عنك."
    },
    "includes": [],
    "badge": null,
    "price": {
     "mode": "fixed",
-    "min": 1000,
-    "max": 1000
+    "min": 999,
+    "max": 999
    },
    "unit": {
-    "en": "added to the website price",
-    "ar": "تُضاف إلى سعر الموقع"
+    "en": "added to the interface price",
+    "ar": "تُضاف إلى سعر الواجهة"
    },
    "qty": null,
    "group": null,
    "requires": [],
    "inPriceList": true,
-   "inEstimator": false,
+   "inEstimator": true,
    "visible": true
   },
   {
    "id": "pages",
    "code": "ADD-PG",
    "title": {
-    "en": "Extra pages",
-    "ar": "صفحات إضافية"
+    "en": "Extra standard pages",
+    "ar": "صفحات عادية إضافية"
    },
    "text": {
-    "en": "Each page beyond the three included in the website.",
-    "ar": "كل صفحة تزيد على الصفحات الثلاث المشمولة في الموقع."
+    "en": "Each standard page beyond the 5 side pages included with the interface.",
+    "ar": "كل صفحة عادية تزيد على الصفحات الجانبية الخمس المشمولة في الواجهة."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "range",
-    "min": 100,
-    "max": 200
+    "mode": "fixed",
+    "min": 99,
+    "max": 99
    },
    "unit": {
     "en": "per page",
@@ -1642,23 +1668,23 @@ window.SITE = {
    "id": "features",
    "code": "ADD-FT",
    "title": {
-    "en": "Extra features",
-    "ar": "ميزات إضافية"
+    "en": "Interactive pages and extra features",
+    "ar": "صفحات تفاعلية وميزات إضافية"
    },
    "text": {
-    "en": "Interactive interfaces and other custom features, as your project needs.",
-    "ar": "واجهات تفاعلية وغيرها من الميزات الخاصة، بحسب احتياج مشروعك."
+    "en": "Each interactive page or special feature your project needs.",
+    "ar": "كل صفحة تفاعلية أو ميزة خاصة بحسب احتياج مشروعك."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "range",
-    "min": 200,
-    "max": 300
+    "mode": "fixed",
+    "min": 199,
+    "max": 199
    },
    "unit": {
-    "en": "per feature",
-    "ar": "للميزة"
+    "en": "per page or feature",
+    "ar": "للصفحة أو الميزة"
    },
    "qty": {
     "min": 0,
@@ -1676,19 +1702,19 @@ window.SITE = {
    "id": "dashboard-standard",
    "code": "DSH-L1",
    "title": {
-    "en": "Standard dashboard",
-    "ar": "لوحة تحكم عادية"
+    "en": "Basic dashboard",
+    "ar": "داشبورد أساسية"
    },
    "text": {
-    "en": "Standard indicators, defined users and roles, and a small database for customer records.",
-    "ar": "مؤشرات عادية ومستخدمون وأدوار محددة وقاعدة بيانات صغيرة لحفظ بيانات العملاء."
+    "en": "Indicators, a set number of users and set roles.",
+    "ar": "مؤشرات، ومستخدمون محددون، وأدوار محددة."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "range",
-    "min": 3000,
-    "max": 4000
+    "mode": "fixed",
+    "min": 999,
+    "max": 999
    },
    "unit": null,
    "qty": null,
@@ -1702,19 +1728,19 @@ window.SITE = {
    "id": "dashboard-medium",
    "code": "DSH-L2",
    "title": {
-    "en": "Medium dashboard",
-    "ar": "لوحة تحكم متوسطة"
+    "en": "Business dashboard",
+    "ar": "داشبورد الأعمال"
    },
    "text": {
-    "en": "Finer control of roles and permissions, more users and pages built for your business: a complete system.",
-    "ar": "تحكم أوسع بالأدوار والصلاحيات وعدد مستخدمين أكبر وصفحات مخصصة لنشاطك: نظام متكامل."
+    "en": "Wider control of roles and permissions, more users and pages made for your business.",
+    "ar": "تحكم أوسع بالأدوار والصلاحيات، وعدد مستخدمين أكبر، وصفحات مخصصة لنشاطك."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "from",
-    "min": 5000,
-    "max": null
+    "mode": "fixed",
+    "min": 1999,
+    "max": 1999
    },
    "unit": null,
    "qty": null,
@@ -1728,19 +1754,19 @@ window.SITE = {
    "id": "dashboard-large",
    "code": "DSH-L3",
    "title": {
-    "en": "Large dashboard",
-    "ar": "لوحة تحكم كبيرة"
+    "en": "Dynamic dashboard",
+    "ar": "داشبورد ديناميكية"
    },
    "text": {
-    "en": "Everything in the medium dashboard, plus full control of your landing-page sections with no change requests after delivery. Includes 3 dynamic sections.",
-    "ar": "كل ما في المتوسطة، مع تحكم كامل بمحتوى أقسام صفحة الهبوط دون طلب تعديلات بعد التسليم. تشمل 3 أقسام ديناميكية."
+    "en": "Full control of the content of the home page and the 5 side pages.",
+    "ar": "تحكم كامل بمحتوى الصفحة الرئيسية والصفحات الجانبية الخمس."
    },
    "includes": [],
    "badge": null,
    "price": {
-    "mode": "from",
-    "min": 6000,
-    "max": null
+    "mode": "fixed",
+    "min": 2999,
+    "max": 2999
    },
    "unit": null,
    "qty": null,
@@ -1754,23 +1780,23 @@ window.SITE = {
    "id": "sections",
    "code": "ADD-SC",
    "title": {
-    "en": "Extra dynamic sections",
-    "ar": "أقسام ديناميكية إضافية"
+    "en": "Control of an extra page",
+    "ar": "التحكم بصفحة إضافية"
    },
    "text": {
-    "en": "A large dashboard includes 3 dynamic sections.",
-    "ar": "اللوحة الكبيرة تشمل 3 أقسام ديناميكية."
+    "en": "Each extra page whose content you manage from the dynamic dashboard.",
+    "ar": "كل صفحة إضافية تتحكم بمحتواها من الداشبورد الديناميكية."
    },
    "includes": [],
    "badge": null,
    "price": {
     "mode": "fixed",
-    "min": 250,
-    "max": 250
+    "min": 199,
+    "max": 199
    },
    "unit": {
-    "en": "per extra section",
-    "ar": "لكل قسم إضافي"
+    "en": "per page",
+    "ar": "للصفحة"
    },
    "qty": {
     "min": 0,
@@ -1801,8 +1827,34 @@ window.SITE = {
    "badge": null,
    "price": {
     "mode": "fixed",
-    "min": 2000,
-    "max": 2000
+    "min": 499,
+    "max": 499
+   },
+   "unit": null,
+   "qty": null,
+   "group": null,
+   "requires": [],
+   "inPriceList": true,
+   "inEstimator": true,
+   "visible": true
+  },
+  {
+   "id": "voicebot",
+   "code": "AI-02",
+   "title": {
+    "en": "Voice bot",
+    "ar": "بوت صوتي"
+   },
+   "text": {
+    "en": "An AI voice bot that answers your customers by voice about your business.",
+    "ar": "بوت صوتي ذكي يرد على عملائك بالصوت ويجيب عن أسئلتهم حول نشاطك."
+   },
+   "includes": [],
+   "badge": null,
+   "price": {
+    "mode": "fixed",
+    "min": 999,
+    "max": 999
    },
    "unit": null,
    "qty": null,
@@ -1842,12 +1894,12 @@ window.SITE = {
   },
   "rounding": 1,
   "notes": {
-   "en": "An estimate from the price guide, not a quote. The final price depends on scope.",
-   "ar": "تقدير من دليل الأسعار وليس عرض سعر. السعر النهائي يعتمد على النطاق."
+   "en": "An estimate from the price guide, not a quote. Any customisation not in this list is discussed outside the set budget.",
+   "ar": "تقدير من دليل الأسعار وليس عرض سعر. أي تخصيص غير مذكور في القائمة يُناقش خارج الميزانية المحددة."
   },
   "validity": {
-   "en": "From the published price guide, in Saudi riyals. Scope and timeline are fixed in a written agreement.",
-   "ar": "من دليل الأسعار المنشور، بالريال السعودي. يُثبَّت النطاق والجدول الزمني في اتفاقية مكتوبة."
+   "en": "From the published price guide, in Saudi riyals. Scope and timeline are fixed in a written agreement; any customisation not listed here is discussed outside the set budget.",
+   "ar": "من دليل الأسعار المنشور، بالريال السعودي. يُثبَّت النطاق والجدول الزمني في اتفاقية مكتوبة، وأي تخصيص غير مذكور هنا يُناقش خارج الميزانية المحددة."
   },
   "estimatorTitle": {
    "en": "Project estimator",

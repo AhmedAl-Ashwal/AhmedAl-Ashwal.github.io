@@ -26,7 +26,7 @@ One engineer who builds the whole system from database to interface (ERPNext/Fra
 
 ## Operating Context
 
-Bilingual: English default, Arabic with full RTL, `?lang=ar|en`. Prices are in SAR and come from the October 2026 list. The printed price guide (a PDF, withdrawn from the website) carried a QR to the site. Command palette (Ctrl/Cmd K) already exists.
+Bilingual: English default, Arabic with full RTL, `?lang=ar|en`. Prices are in SAR and come from the December 2026 list (fixed prices: three interface tiers with 5 side pages each, three dashboard tiers, per-page add-ons, chatbot and voice bot); any customisation not on the list is discussed outside the set budget. The printed price guide (a PDF, withdrawn from the website) carried a QR to the site. Command palette (Ctrl/Cmd K) already exists.
 
 ## Capabilities and Constraints
 

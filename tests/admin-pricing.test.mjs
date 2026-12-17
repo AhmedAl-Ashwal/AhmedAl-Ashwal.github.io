@@ -162,6 +162,8 @@ test('deleting a service cleans requires references', () => {
 
 test('diff summary lists price changes, additions, removals and hides', () => {
   const before = defaultContent();
+  // the default prices are all fixed; give the item a range price first so the range change is covered
+  before.services.find((s) => s.id === 'website-basic').price = { mode: 'range', min: 3000, max: 4000 };
   const after = clone(before);
   const basic = after.services.find((s) => s.id === 'website-basic');
   basic.price = { mode: 'range', min: 3500, max: 4500 };
@@ -173,7 +175,7 @@ test('diff summary lists price changes, additions, removals and hides', () => {
 
   const s = summarizePricingChanges(before, after);
   const text = s.items.map((i) => `${i.kind}|${i.text}`);
-  assert.ok(text.includes('price|"Website": price changed 3000-4000 to 3500-4500'), text.join('\n'));
+  assert.ok(text.includes('price|"Standard interface": price changed 3000-4000 to 3500-4500'), text.join('\n'));
   assert.ok(text.some((t) => t.startsWith('added|') && t.includes('Consulting hour') && t.includes('150-250')));
   assert.ok(text.some((t) => t.startsWith('removed|') && t.includes('Content preparation')));
   assert.ok(text.some((t) => t.startsWith('hidden|') && t.includes('Hidden "AI chatbot')));
@@ -213,8 +215,8 @@ test('group suggestions come from existing groups', () => {
   const doc = defaultContent();
   const groups = groupSuggestions(doc.services);
   assert.deepEqual(groups.map((g) => g.name), ['website', 'dashboard']);
-  assert.deepEqual(groups.map((g) => g.count), [2, 3]);
-  assert.deepEqual(groups.map((g) => g.estimatorCount), [2, 3]);
+  assert.deepEqual(groups.map((g) => g.count), [3, 3]);
+  assert.deepEqual(groups.map((g) => g.estimatorCount), [3, 3]);
   assert.deepEqual(groupSuggestions([svc('a'), svc('b')]), [], 'items without a group suggest nothing');
   const extra = [...doc.services, svc('t', { group: 'tier' })];
   assert.deepEqual(groupSuggestions(extra).map((g) => g.name), ['website', 'dashboard', 'tier']);

@@ -9,6 +9,9 @@ const check = (mutate) => {
   return validateContent(doc);
 };
 const svc = (doc, id) => doc.services.find((s) => s.id === id);
+const svcAt = (id) => defaultContent().services.findIndex((s) => s.id === id);
+// the default prices are all fixed (min = max); tests about ranges set a range price first
+const asRange = (doc, id, min = 100, max = 200) => { svc(doc, id).price = { mode: 'range', min, max }; };
 
 test('defaultContent validates with no errors', () => {
   const r = validateContent(defaultContent());
@@ -101,13 +104,13 @@ test('warns, but does not fail, when requires points at an item that is hidden o
 });
 
 test('rejects min>max', () => {
-  const r = check((d) => { svc(d, 'pages').price.min = 300; });
+  const r = check((d) => { asRange(d, 'pages'); svc(d, 'pages').price.min = 300; });
   assert.equal(r.ok, false);
-  assert.ok(has(r, 'services.3.price.max') || has(r, 'services.3.price.min'));
+  assert.ok(has(r, `services.${svcAt('pages')}.price.max`) || has(r, `services.${svcAt('pages')}.price.min`));
 });
 
 test('range prices need a maximum; fixed, from and ask are normalised', () => {
-  assert.ok(check((d) => { svc(d, 'pages').price.max = null; }).errors.length > 0);
+  assert.ok(check((d) => { asRange(d, 'pages'); svc(d, 'pages').price.max = null; }).errors.length > 0);
   const r = check((d) => {
     svc(d, 'pages').price = { mode: 'fixed', min: 150, max: 99999 };
     svc(d, 'features').price = { mode: 'from', min: 200, max: 300 };
@@ -155,22 +158,22 @@ test('a missing, null or non-numeric price.min is an error unless the mode is as
 });
 
 test('prices are non-negative integers up to 10,000,000', () => {
-  assert.ok(check((d) => { svc(d, 'pages').price.min = -1; }).errors.length > 0);
-  assert.ok(check((d) => { svc(d, 'pages').price.min = 10.5; }).errors.length > 0);
-  assert.ok(check((d) => { svc(d, 'pages').price.max = 10000001; }).errors.length > 0);
-  assert.ok(check((d) => { svc(d, 'pages').price.mode = 'bogus'; }).errors.some((e) => e.path === 'services.3.price.mode'));
-  assert.equal(check((d) => { svc(d, 'pages').price.max = 10000000; }).ok, true);
+  assert.ok(check((d) => { asRange(d, 'pages'); svc(d, 'pages').price.min = -1; }).errors.length > 0);
+  assert.ok(check((d) => { asRange(d, 'pages'); svc(d, 'pages').price.min = 10.5; }).errors.length > 0);
+  assert.ok(check((d) => { asRange(d, 'pages'); svc(d, 'pages').price.max = 10000001; }).errors.length > 0);
+  assert.ok(check((d) => { svc(d, 'pages').price.mode = 'bogus'; }).errors.some((e) => e.path === `services.${svcAt('pages')}.price.mode`));
+  assert.equal(check((d) => { asRange(d, 'pages'); svc(d, 'pages').price.max = 10000000; }).ok, true);
 });
 
 test('rejects qty default outside min..max', () => {
   const r = check((d) => { svc(d, 'pages').qty.default = 25; });
   assert.equal(r.ok, false);
-  assert.ok(has(r, 'services.3.qty.default'));
-  assert.ok(has(check((d) => { svc(d, 'pages').qty.default = -1; }), 'services.3.qty.default'));
+  assert.ok(has(r, `services.${svcAt('pages')}.qty.default`));
+  assert.ok(has(check((d) => { svc(d, 'pages').qty.default = -1; }), `services.${svcAt('pages')}.qty.default`));
 });
 
 test('qty max may not exceed pricing.maxQty and min may not exceed max', () => {
-  assert.ok(has(check((d) => { svc(d, 'pages').qty.max = 21; }), 'services.3.qty.max'));
+  assert.ok(has(check((d) => { svc(d, 'pages').qty.max = 21; }), `services.${svcAt('pages')}.qty.max`));
   assert.equal(check((d) => { d.pricing.maxQty = 50; svc(d, 'pages').qty.max = 50; }).ok, true);
   assert.ok(check((d) => { svc(d, 'pages').qty.min = 5; svc(d, 'pages').qty.max = 4; svc(d, 'pages').qty.default = 5; }).errors.length > 0);
   assert.ok(check((d) => { svc(d, 'pages').qty.step = 0; }).errors.length > 0);
@@ -180,6 +183,7 @@ test('a group needs at least one estimator item', () => {
   const r = check((d) => {
     svc(d, 'website-basic').inEstimator = false;
     svc(d, 'website-full').inEstimator = false;
+    svc(d, 'website-pro').inEstimator = false;
   });
   assert.ok(r.errors.some((e) => /estimator/i.test(e.message)));
 });
