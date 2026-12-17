@@ -98,8 +98,10 @@ const clampPrice = (n) => Math.min(MAX_PRICE, Math.max(0, Math.floor(isNum(n) ? 
 
 /**
  * Switch the price mode and return numbers that are valid in the new mode:
- *   range: min <= max, both set      fixed: one amount (max = min)      from: min only (max null)      ask: nothing
- * `memory` ({min, max}) is what the item had before it was switched to "ask"; it is restored when leaving "ask".
+ *   range: min <= max, both set      fixed: one amount (max = min)      from: min only (max null)
+ *   ask: the amounts are kept (min, and max null or >= min) but not shown, so leaving "ask" brings them back;
+ *        the public site never receives them (`withoutHiddenPrices` in lib/content-store.mjs).
+ * `memory` ({min, max}) overrides the kept amounts when leaving "ask" (an item saved before amounts were kept has 0/null).
  */
 export function changePriceMode(price, mode, memory = null) {
   const cur = price && typeof price === 'object' ? price : { mode: 'ask', min: 0, max: null };
@@ -115,7 +117,7 @@ export function changePriceMode(price, mode, memory = null) {
   if (mode === 'range') return { mode, min: lo, max: hi === null ? lo : Math.max(lo, hi) };
   if (mode === 'fixed') return { mode, min: lo, max: lo };
   if (mode === 'from') return { mode, min: lo, max: null };
-  return { mode: 'ask', min: 0, max: null };
+  return { mode: 'ask', min: lo, max: hi === null ? null : Math.max(lo, hi) };
 }
 
 /** Set min or max as typed. In "fixed" mode the one amount is both. Values are not clamped: problems are reported instead. */

@@ -116,7 +116,19 @@ test('range prices need a maximum; fixed, from and ask are normalised', () => {
   assert.equal(r.ok, true);
   assert.deepEqual(r.content.services.find((s) => s.id === 'pages').price, { mode: 'fixed', min: 150, max: 150 });
   assert.deepEqual(r.content.services.find((s) => s.id === 'features').price, { mode: 'from', min: 200, max: null });
-  assert.deepEqual(r.content.services.find((s) => s.id === 'chatbot').price, { mode: 'ask', min: 0, max: null });
+  assert.deepEqual(r.content.services.find((s) => s.id === 'chatbot').price, { mode: 'ask', min: 50, max: 60 }, 'ask keeps its amounts');
+});
+
+test('ask keeps valid amounts for later and drops invalid ones without an error', () => {
+  const askOf = (price) => {
+    const r = check((d) => { svc(d, 'pages').price = { mode: 'ask', ...price }; });
+    assert.equal(r.ok, true, JSON.stringify(r.errors));
+    return r.content.services.find((s) => s.id === 'pages').price;
+  };
+  assert.deepEqual(askOf({ min: 3000, max: null }), { mode: 'ask', min: 3000, max: null });
+  assert.deepEqual(askOf({ min: 500, max: 100 }), { mode: 'ask', min: 500, max: null }, 'max below min is dropped');
+  assert.deepEqual(askOf({ min: -5, max: 10 }), { mode: 'ask', min: 0, max: 10 });
+  assert.deepEqual(askOf({ min: 1.5, max: 20_000_000 }), { mode: 'ask', min: 0, max: null });
 });
 
 test('a missing, null or non-numeric price.min is an error unless the mode is ask', () => {

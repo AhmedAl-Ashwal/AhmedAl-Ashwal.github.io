@@ -26,7 +26,7 @@ Kinds: pure (no I/O, runs in Node and browser), DOM (browser only), server (Node
 | `lib/schema.mjs` | pure | `validateContent`, `defaultContent`, `migrate`, `THEME_IDS`; also used by the admin in the browser |
 | `lib/theme-router.mjs` | pure | `pickTheme({query, cookie, settings, random})` |
 | `lib/store.mjs` | server | Upstash REST client or memory store behind one interface: `get set del incr incrby hincrby hgetall hlen lpush ltrim lrange llen lrem zadd zrem zcard zrevrange zrangebyscore zremrangebyscore zremrangebyrank sadd srem scard pfadd pfcount expire pipeline` (plus `clear` and `dump` for tests and the dev server); `set` takes `{ex, xx}` (`xx` writes only an existing key and answers `null` when it did not) |
-| `lib/content-store.mjs` | server | Store keys, published content, versions (keep 30), etag and the stale-etag rule (`checkEtag`), `requireStore` |
+| `lib/content-store.mjs` | server | Store keys, published content, versions (keep 30), etag and the stale-etag rule (`checkEtag`), `requireStore`, `withoutHiddenPrices` (public output drops the kept amounts of `ask` prices) |
 | `lib/http.mjs` | server | `handle`, `readJson`, cookies, `clientIp`, `ipKey` (an IPv6 address is its /64), `ipHash`, `geo`, `parseUa`, `sameOrigin` |
 | `lib/auth.mjs` | server | Signed session token with a session epoch, constant-time password check, CSRF guard, `requireAdmin` |
 | `lib/ratelimit.mjs` | server | Fixed-window limits on `ipHash` keys; INCR and EXPIRE NX in one pipeline |

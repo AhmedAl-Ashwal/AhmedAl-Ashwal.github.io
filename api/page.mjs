@@ -8,7 +8,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { store } from '../lib/store.mjs';
-import { bakedContent, getPublished } from '../lib/content-store.mjs';
+import { bakedContent, getPublished, withoutHiddenPrices } from '../lib/content-store.mjs';
 import { DEFAULT_THEME_IDS, FALLBACK_THEME, pickTheme } from '../lib/theme-router.mjs';
 import { HttpError, getCookie, handle, isHttps, queryOf, requireMethod, setCookie } from '../lib/http.mjs';
 
@@ -161,7 +161,7 @@ export default handle(async (req, res) => {
       published = null; // Redis down or missing env: fall back to the baked defaults
     }
   }
-  const content = published ? published.content : preview ? null : await bakedContent();
+  const content = withoutHiddenPrices(published ? published.content : preview ? null : await bakedContent());
 
   // Preview may show any theme (even a disabled one) so the owner can look before enabling it.
   const settings = preview ? { default: FALLBACK_THEME, enabled: DEFAULT_THEME_IDS } : content && content.themes;

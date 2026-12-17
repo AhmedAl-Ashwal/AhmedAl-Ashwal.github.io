@@ -70,12 +70,18 @@ test('price mode transitions keep min and max valid', () => {
       if (to === 'range') assert.ok(p.max >= p.min);
       if (to === 'fixed') assert.equal(p.max, p.min);
       if (to === 'from') assert.equal(p.max, null);
-      if (to === 'ask') assert.deepEqual([p.min, p.max], [0, null]);
+      if (to === 'ask') assert.ok(p.max === null || p.max >= p.min, `${from.mode} -> ask keeps ordered amounts`);
       const doc = withServices([svc('probe', { price: p })]);
       assert.deepEqual(errorsOf(doc).filter((e) => e.startsWith('services.0.price')), []);
     }
   }
-  // the numbers come back after a trip through "ask"
+  // "ask" keeps the amounts, so they come back after a trip through it even without memory (and after a save)
+  for (const start of starts.slice(0, 3)) {
+    const hidden = changePriceMode(start, 'ask');
+    assert.deepEqual([hidden.min, hidden.max], [start.min, start.max], `${start.mode} -> ask`);
+    assert.deepEqual(changePriceMode(hidden, start.mode), start, `${start.mode} -> ask -> ${start.mode}`);
+  }
+  // memory still wins for an item saved before amounts were kept (0/null)
   const memory = { min: 150, max: 250 };
   assert.deepEqual(changePriceMode({ mode: 'ask', min: 0, max: null }, 'range', memory), { mode: 'range', min: 150, max: 250 });
   assert.deepEqual(changePriceMode({ mode: 'ask', min: 0, max: null }, 'from', memory), { mode: 'from', min: 150, max: null });

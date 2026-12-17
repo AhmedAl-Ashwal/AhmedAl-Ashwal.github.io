@@ -63,7 +63,7 @@ export const P = {
   modeRangeHint: { en: 'Shows “3,000 - 4,000”. Totals add up the lowest and the highest prices.', ar: 'يظهر «3,000 - 4,000». تجمع الإجماليات الحد الأدنى والحد الأعلى.' },
   modeFixedHint: { en: 'Shows one amount.', ar: 'يظهر مبلغ واحد.' },
   modeFromHint: { en: 'Shows “From 5,000”. Any total that includes it becomes “From …”.', ar: 'يظهر «تبدأ من 5,000». أي إجمالي يشملها يصبح «تبدأ من …».' },
-  modeAskHint: { en: 'Shows “Contact for price” and adds nothing to the total.', ar: 'يظهر «تواصل لمعرفة السعر» ولا يضيف شيئًا إلى الإجمالي.' },
+  modeAskHint: { en: 'Shows “Contact for price” and adds nothing to the total. The amounts are kept, hidden from visitors, and come back when you pick another mode.', ar: 'يظهر «تواصل لمعرفة السعر» ولا يضيف شيئًا إلى الإجمالي. تُحفظ الأرقام مخفية عن الزوار، وتعود عند اختيار نوع سعر آخر.' },
   fMin: { en: 'Lowest price', ar: 'أقل سعر' },
   fPrice: { en: 'Price', ar: 'السعر' },
   fFrom: { en: 'Starting price', ar: 'سعر البداية' },
